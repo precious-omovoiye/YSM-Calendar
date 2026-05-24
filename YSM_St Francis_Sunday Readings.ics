@@ -1,0 +1,3134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//YSM Francis Sub-Council//Sunday Readings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALDESC:Sunday Mass readings with liturgical season\, year\, colour a
+ nd gospel reflection. Feast day write-ups for patron saints. YSM St. Franc
+ is Sub-Council\, Port Harcourt Diocese.
+X-WR-CALNAME:YSM — Sunday Readings & Feast Days
+X-WR-TIMEZONE:Africa/Lagos
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Epiphany of the Lord\, Year A
+DTSTART;VALUE=DATE:20260104
+DTEND;VALUE=DATE:20260105
+DTSTAMP:20260504T005517Z
+UID:readings-20260104-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Epiphany of the Lord\nLectionary
+  Year: A (2026)\nLiturgical Colour: White\n\nFirst Reading:       Isaiah 6
+ 0:1-6\nResponsorial Psalm:  Ps 72:1-2\,7-8\,10-11\,12-13\nSecond Reading: 
+      Ephesians 3:2-3\,5-6\nGospel:              Matthew 2:1-12\n\nReflecti
+ on:\n"We saw his star when it rose and have come to worship him." — Matt
+  2:2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Epiphany of the Lord\, Year A\nGospel: Mat
+ thew 2:1-12\n"We saw his star when it rose and have come to worship him." 
+ — Matt 2:2
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Baptism of the Lord\, Year A
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+DTSTAMP:20260504T005517Z
+UID:readings-20260111-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Baptism of the Lord\nLectionary 
+ Year: A (2026)\nLiturgical Colour: White\n\nFirst Reading:       Isaiah 42
+ :1-4\,6-7\nResponsorial Psalm:  Ps 29:1-2\,3-4\,3\,9-10\nSecond Reading:  
+     Acts 10:34-38\nGospel:              Matthew 3:13-17\n\nReflection:\n"T
+ his is my beloved Son\, with whom I am well pleased." — Matt 3:17
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Baptism of the Lord\, Year A\nGospel: Matt
+ hew 3:13-17\n"This is my beloved Son\, with whom I am well pleased." — M
+ att 3:17
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 2nd Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260118
+DTEND;VALUE=DATE:20260119
+DTSTAMP:20260504T005517Z
+UID:readings-20260118-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 2nd Sunday in Ordinary Time\nLec
+ tionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       I
+ saiah 49:3\,5-6\nResponsorial Psalm:  Ps 40:2\,4\,7-8\,8-9\,10\nSecond Rea
+ ding:      1 Corinthians 1:1-3\nGospel:              John 1:29-34\n\nRefle
+ ction:\n"Behold\, the Lamb of God\, who takes away the sin of the world!" 
+ — John 1:29
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 2nd Sunday in Ordinary Time\, Year A\nGosp
+ el: John 1:29-34\n"Behold\, the Lamb of God\, who takes away the sin of th
+ e world!" — John 1:29
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 3rd Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260125
+DTEND;VALUE=DATE:20260126
+DTSTAMP:20260504T005517Z
+UID:readings-20260125-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 3rd Sunday in Ordinary Time\nLec
+ tionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       I
+ saiah 8:23-9:3\nResponsorial Psalm:  Ps 27:1\,4\,13-14\nSecond Reading:   
+    1 Corinthians 1:10-13\,17\nGospel:              Matthew 4:12-23\n\nRefl
+ ection:\n"Follow me\, and I will make you fishers of men." — Matt 4:19
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 3rd Sunday in Ordinary Time\, Year A\nGosp
+ el: Matthew 4:12-23\n"Follow me\, and I will make you fishers of men." —
+  Matt 4:19
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 4th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+DTSTAMP:20260504T005517Z
+UID:readings-20260201-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 4th Sunday in Ordinary Time\nLec
+ tionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       Z
+ ephaniah 2:3\,3:12-13\nResponsorial Psalm:  Ps 146:6-7\,8-9\,9-10\nSecond 
+ Reading:      1 Corinthians 1:26-31\nGospel:              Matthew 5:1-12\n
+ \nReflection:\n"Blessed are the poor in spirit\, for theirs is the kingdom
+  of heaven." — Matt 5:3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 4th Sunday in Ordinary Time\, Year A\nGosp
+ el: Matthew 5:1-12\n"Blessed are the poor in spirit\, for theirs is the ki
+ ngdom of heaven." — Matt 5:3
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 5th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260208
+DTEND;VALUE=DATE:20260209
+DTSTAMP:20260504T005517Z
+UID:readings-20260208-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 5th Sunday in Ordinary Time\nLec
+ tionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       I
+ saiah 58:7-10\nResponsorial Psalm:  Ps 112:4-5\,6-7\,8-9\nSecond Reading: 
+      1 Corinthians 2:1-5\nGospel:              Matthew 5:13-16\n\nReflecti
+ on:\n"Let your light shine before others\, so that they may see your good 
+ works." — Matt 5:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 5th Sunday in Ordinary Time\, Year A\nGosp
+ el: Matthew 5:13-16\n"Let your light shine before others\, so that they ma
+ y see your good works." — Matt 5:16
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 6th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260215
+DTEND;VALUE=DATE:20260216
+DTSTAMP:20260504T005517Z
+UID:readings-20260215-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 6th Sunday in Ordinary Time\nLec
+ tionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       S
+ irach 15:15-20\nResponsorial Psalm:  Ps 119:1-2\,4-5\,17-18\,33-34\nSecond
+  Reading:      1 Corinthians 2:6-10\nGospel:              Matthew 5:17-37\
+ n\nReflection:\n"Let what you say be simply Yes or No." — Matt 5:37
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 6th Sunday in Ordinary Time\, Year A\nGosp
+ el: Matthew 5:17-37\n"Let what you say be simply Yes or No." — Matt 5:37
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 1st Sunday of Lent\, Year A
+DTSTART;VALUE=DATE:20260222
+DTEND;VALUE=DATE:20260223
+DTSTAMP:20260504T005517Z
+UID:readings-20260222-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 1st Sunday of Lent\nLectionary Y
+ ear: A (2026)\nLiturgical Colour: Violet\n\nFirst Reading:       Genesis 2
+ :7-9\,3:1-7\nResponsorial Psalm:  Ps 51:3-4\,5-6\,12-13\,17\nSecond Readin
+ g:      Romans 5:12-19\nGospel:              Matthew 4:1-11\n\nReflection:
+ \n"Man shall not live by bread alone\, but by every word from the mouth of
+  God." — Matt 4:4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 1st Sunday of Lent\, Year A\nGospel: Matth
+ ew 4:1-11\n"Man shall not live by bread alone\, but by every word from the
+  mouth of God." — Matt 4:4
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 2nd Sunday of Lent\, Year A
+DTSTART;VALUE=DATE:20260301
+DTEND;VALUE=DATE:20260302
+DTSTAMP:20260504T005517Z
+UID:readings-20260301-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 2nd Sunday of Lent\nLectionary Y
+ ear: A (2026)\nLiturgical Colour: Violet\n\nFirst Reading:       Genesis 1
+ 2:1-4\nResponsorial Psalm:  Ps 33:4-5\,18-19\,20\,22\nSecond Reading:     
+  2 Timothy 1:8-10\nGospel:              Matthew 17:1-9\n\nReflection:\n"Th
+ is is my beloved Son\, with whom I am well pleased\; listen to him." — M
+ att 17:5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 2nd Sunday of Lent\, Year A\nGospel: Matth
+ ew 17:1-9\n"This is my beloved Son\, with whom I am well pleased\; listen 
+ to him." — Matt 17:5
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 3rd Sunday of Lent\, Year A
+DTSTART;VALUE=DATE:20260308
+DTEND;VALUE=DATE:20260309
+DTSTAMP:20260504T005517Z
+UID:readings-20260308-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 3rd Sunday of Lent\nLectionary Y
+ ear: A (2026)\nLiturgical Colour: Violet\n\nFirst Reading:       Exodus 17
+ :3-7\nResponsorial Psalm:  Ps 95:1-2\,6-7\,8-9\nSecond Reading:      Roman
+ s 5:1-2\,5-8\nGospel:              John 4:5-42\n\nReflection:\n"Whoever dr
+ inks of the water that I will give him will never be thirsty again." — J
+ ohn 4:14
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 3rd Sunday of Lent\, Year A\nGospel: John 
+ 4:5-42\n"Whoever drinks of the water that I will give him will never be th
+ irsty again." — John 4:14
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 4th Sunday of Lent\, Year A
+DTSTART;VALUE=DATE:20260315
+DTEND;VALUE=DATE:20260316
+DTSTAMP:20260504T005517Z
+UID:readings-20260315-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 4th Sunday of Lent\nLectionary Y
+ ear: A (2026)\nLiturgical Colour: Rose/Violet\n\nFirst Reading:       1 Sa
+ muel 16:1\,6-7\,10-13\nResponsorial Psalm:  Ps 23:1-3\,3-4\,5\,6\nSecond R
+ eading:      Ephesians 5:8-14\nGospel:              John 9:1-41\n\nReflect
+ ion:\n"I am the light of the world." — John 9:5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 4th Sunday of Lent\, Year A\nGospel: John 
+ 9:1-41\n"I am the light of the world." — John 9:5
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 5th Sunday of Lent\, Year A
+DTSTART;VALUE=DATE:20260322
+DTEND;VALUE=DATE:20260323
+DTSTAMP:20260504T005517Z
+UID:readings-20260322-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 5th Sunday of Lent\nLectionary Y
+ ear: A (2026)\nLiturgical Colour: Violet\n\nFirst Reading:       Ezekiel 3
+ 7:12-14\nResponsorial Psalm:  Ps 130:1-2\,3-4\,5-6\,7-8\nSecond Reading:  
+     Romans 8:8-11\nGospel:              John 11:1-45\n\nReflection:\n"I am
+  the resurrection and the life. Whoever believes in me\, though he die\, y
+ et shall he live." — John 11:25
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 5th Sunday of Lent\, Year A\nGospel: John 
+ 11:1-45\n"I am the resurrection and the life. Whoever believes in me\, tho
+ ugh he die\, yet shall he live." — John 11:25
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Palm Sunday\, Year A
+DTSTART;VALUE=DATE:20260329
+DTEND;VALUE=DATE:20260330
+DTSTAMP:20260504T005517Z
+UID:readings-20260329-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Palm Sunday\nLectionary Year: A 
+ (2026)\nLiturgical Colour: Red\n\nFirst Reading:       Isaiah 50:4-7\nResp
+ onsorial Psalm:  Ps 22:8-9\,17-18\,19-20\,23-24\nSecond Reading:      Phil
+ ippians 2:6-11\nGospel:              Matthew 26:14-27:66\n\nReflection:\n"
+ He humbled himself by becoming obedient to the point of death\, even death
+  on a cross." — Phil 2:8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Palm Sunday\, Year A\nGospel: Matthew 26:1
+ 4-27:66\n"He humbled himself by becoming obedient to the point of death\, 
+ even death on a cross." — Phil 2:8
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Easter Sunday\, Year A
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+DTSTAMP:20260504T005517Z
+UID:readings-20260405-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Easter Sunday\nLectionary Year: 
+ A (2026)\nLiturgical Colour: White\n\nFirst Reading:       Acts 10:34\,37-
+ 43\nResponsorial Psalm:  Ps 118:1-2\,16-17\,22-23\nSecond Reading:      1 
+ Corinthians 5:6-8\nGospel:              John 20:1-9\n\nReflection:\n"He ha
+ s risen\, as he said." — Matt 28:6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Easter Sunday\, Year A\nGospel: John 20:1-
+ 9\n"He has risen\, as he said." — Matt 28:6
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 2nd Sunday of Easter (Divine Mercy)\, Year A
+DTSTART;VALUE=DATE:20260412
+DTEND;VALUE=DATE:20260413
+DTSTAMP:20260504T005517Z
+UID:readings-20260412-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 2nd Sunday of Easter (Divine Mer
+ cy)\nLectionary Year: A (2026)\nLiturgical Colour: White\n\nFirst Reading:
+        Acts 2:42-47\nResponsorial Psalm:  Ps 118:2-4\,13-15\,22-24\nSecond
+  Reading:      1 Peter 1:3-9\nGospel:              John 20:19-31\n\nReflec
+ tion:\n"Blessed are those who have not seen and yet have believed." — Jo
+ hn 20:29
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 2nd Sunday of Easter (Divine Mercy)\, Year
+  A\nGospel: John 20:19-31\n"Blessed are those who have not seen and yet ha
+ ve believed." — John 20:29
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 3rd Sunday of Easter\, Year A
+DTSTART;VALUE=DATE:20260419
+DTEND;VALUE=DATE:20260420
+DTSTAMP:20260504T005517Z
+UID:readings-20260419-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 3rd Sunday of Easter\nLectionary
+  Year: A (2026)\nLiturgical Colour: White\n\nFirst Reading:       Acts 2:1
+ 4\,22-33\nResponsorial Psalm:  Ps 16:1-2\,5\,7-8\,9-10\,11\nSecond Reading
+ :      1 Peter 1:17-21\nGospel:              Luke 24:13-35\n\nReflection:\
+ n"Were not our hearts burning within us while he talked with us on the roa
+ d?" — Luke 24:32
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 3rd Sunday of Easter\, Year A\nGospel: Luk
+ e 24:13-35\n"Were not our hearts burning within us while he talked with us
+  on the road?" — Luke 24:32
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 4th Sunday of Easter\, Year A
+DTSTART;VALUE=DATE:20260426
+DTEND;VALUE=DATE:20260427
+DTSTAMP:20260504T005517Z
+UID:readings-20260426-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 4th Sunday of Easter\nLectionary
+  Year: A (2026)\nLiturgical Colour: White\n\nFirst Reading:       Acts 2:1
+ 4\,36-41\nResponsorial Psalm:  Ps 23:1-3\,3-4\,5\,6\nSecond Reading:      
+ 1 Peter 2:20-25\nGospel:              John 10:1-10\n\nReflection:\n"I came
+  that they may have life and have it abundantly." — John 10:10
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 4th Sunday of Easter\, Year A\nGospel: Joh
+ n 10:1-10\n"I came that they may have life and have it abundantly." — Jo
+ hn 10:10
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 5th Sunday of Easter\, Year A
+DTSTART;VALUE=DATE:20260503
+DTEND;VALUE=DATE:20260504
+DTSTAMP:20260504T005517Z
+UID:readings-20260503-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 5th Sunday of Easter\nLectionary
+  Year: A (2026)\nLiturgical Colour: White\n\nFirst Reading:       Acts 6:1
+ -7\nResponsorial Psalm:  Ps 33:1-2\,4-5\,18-19\nSecond Reading:      1 Pet
+ er 2:4-9\nGospel:              John 14:1-12\n\nReflection:\n"I am the way\
+ , and the truth\, and the life." — John 14:6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 5th Sunday of Easter\, Year A\nGospel: Joh
+ n 14:1-12\n"I am the way\, and the truth\, and the life." — John 14:6
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 6th Sunday of Easter\, Year A
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+DTSTAMP:20260504T005517Z
+UID:readings-20260510-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 6th Sunday of Easter\nLectionary
+  Year: A (2026)\nLiturgical Colour: White\n\nFirst Reading:       Acts 8:5
+ -8\,14-17\nResponsorial Psalm:  Ps 66:1-3\,4-5\,6-7\,16\,20\nSecond Readin
+ g:      1 Peter 3:15-18\nGospel:              John 14:15-21\n\nReflection:
+ \n"I will not leave you as orphans\; I will come to you." — John 14:18
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 6th Sunday of Easter\, Year A\nGospel: Joh
+ n 14:15-21\n"I will not leave you as orphans\; I will come to you." — Jo
+ hn 14:18
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 7th Sunday of Easter\, Year A
+DTSTART;VALUE=DATE:20260517
+DTEND;VALUE=DATE:20260518
+DTSTAMP:20260504T005517Z
+UID:readings-20260517-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 7th Sunday of Easter\nLectionary
+  Year: A (2026)\nLiturgical Colour: White\n\nFirst Reading:       Acts 1:1
+ 2-14\nResponsorial Psalm:  Ps 27:1\,4\,7-8\nSecond Reading:      1 Peter 4
+ :13-16\nGospel:              John 17:1-11\n\nReflection:\n"This is eternal
+  life\, that they know you\, the only true God." — John 17:3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 7th Sunday of Easter\, Year A\nGospel: Joh
+ n 17:1-11\n"This is eternal life\, that they know you\, the only true God.
+ " — John 17:3
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Pentecost Sunday\, Year A
+DTSTART;VALUE=DATE:20260524
+DTEND;VALUE=DATE:20260525
+DTSTAMP:20260504T005517Z
+UID:readings-20260524-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Pentecost Sunday\nLectionary Yea
+ r: A (2026)\nLiturgical Colour: Red\n\nFirst Reading:       Acts 2:1-11\nR
+ esponsorial Psalm:  Ps 104:1\,24\,29-30\,31\,34\nSecond Reading:      1 Co
+ rinthians 12:3-7\,12-13\nGospel:              John 20:19-23\n\nReflection:
+ \n"Receive the Holy Spirit." — John 20:22
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Pentecost Sunday\, Year A\nGospel: John 20
+ :19-23\n"Receive the Holy Spirit." — John 20:22
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Trinity Sunday\, Year A
+DTSTART;VALUE=DATE:20260531
+DTEND;VALUE=DATE:20260601
+DTSTAMP:20260504T005517Z
+UID:readings-20260531-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Trinity Sunday\nLectionary Year:
+  A (2026)\nLiturgical Colour: White\n\nFirst Reading:       Exodus 34:4-6\
+ ,8-9\nResponsorial Psalm:  Daniel 3:52-56\nSecond Reading:      2 Corinthi
+ ans 13:11-13\nGospel:              John 3:16-18\n\nReflection:\n"God so lo
+ ved the world that he gave his only Son." — John 3:16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Trinity Sunday\, Year A\nGospel: John 3:16
+ -18\n"God so loved the world that he gave his only Son." — John 3:16
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Corpus Christi (Sunday transfer)\, Year A
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+DTSTAMP:20260504T005517Z
+UID:readings-20260607-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Corpus Christi (Sunday transfer)
+ \nLectionary Year: A (2026)\nLiturgical Colour: White\n\nFirst Reading:   
+     Deuteronomy 8:2-3\,14-16\nResponsorial Psalm:  Ps 147:12-13\,14-15\,19
+ -20\nSecond Reading:      1 Corinthians 10:16-17\nGospel:              Joh
+ n 6:51-58\n\nReflection:\n"Whoever feeds on my flesh and drinks my blood h
+ as eternal life." — John 6:54
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Corpus Christi (Sunday transfer)\, Year A\
+ nGospel: John 6:51-58\n"Whoever feeds on my flesh and drinks my blood has 
+ eternal life." — John 6:54
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 11th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260614
+DTEND;VALUE=DATE:20260615
+DTSTAMP:20260504T005517Z
+UID:readings-20260614-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 11th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Exodus 19:2-6\nResponsorial Psalm:  Ps 100:1-2\,3\,5\nSecond Reading:     
+  Romans 5:6-11\nGospel:              Matthew 9:36-10:8\n\nReflection:\n"Th
+ e harvest is plentiful\, but the labourers are few." — Matt 9:37
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 11th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 9:36-10:8\n"The harvest is plentiful\, but the labourers are 
+ few." — Matt 9:37
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 12th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+DTSTAMP:20260504T005517Z
+UID:readings-20260621-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 12th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Jeremiah 20:10-13\nResponsorial Psalm:  Ps 69:8-10\,14\,17\,33-35\nSecond 
+ Reading:      Romans 5:12-15\nGospel:              Matthew 10:26-33\n\nRef
+ lection:\n"Even the hairs of your head are all numbered." — Matt 10:30
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 12th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 10:26-33\n"Even the hairs of your head are all numbered." —
+  Matt 10:30
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 13th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+DTSTAMP:20260504T005517Z
+UID:readings-20260628-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 13th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ 2 Kings 4:8-11\,14-16\nResponsorial Psalm:  Ps 89:2-3\,16-17\,18-19\nSecon
+ d Reading:      Romans 6:3-4\,8-11\nGospel:              Matthew 10:37-42\
+ n\nReflection:\n"Whoever finds his life will lose it\, and whoever loses h
+ is life for my sake will find it." — Matt 10:39
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 13th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 10:37-42\n"Whoever finds his life will lose it\, and whoever 
+ loses his life for my sake will find it." — Matt 10:39
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 14th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+DTSTAMP:20260504T005517Z
+UID:readings-20260705-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 14th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Zechariah 9:9-10\nResponsorial Psalm:  Ps 145:1-2\,8-9\,10-11\,13-14\nSeco
+ nd Reading:      Romans 8:9\,11-13\nGospel:              Matthew 11:25-30\
+ n\nReflection:\n"Come to me\, all who labour and are heavy laden\, and I w
+ ill give you rest." — Matt 11:28
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 14th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 11:25-30\n"Come to me\, all who labour and are heavy laden\, 
+ and I will give you rest." — Matt 11:28
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 15th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+DTSTAMP:20260504T005517Z
+UID:readings-20260712-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 15th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Isaiah 55:10-11\nResponsorial Psalm:  Ps 65:10\,11\,12-13\,14\nSecond Read
+ ing:      Romans 8:18-23\nGospel:              Matthew 13:1-23\n\nReflecti
+ on:\n"He who has ears\, let him hear." — Matt 13:9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 15th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 13:1-23\n"He who has ears\, let him hear." — Matt 13:9
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 16th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260719
+DTEND;VALUE=DATE:20260720
+DTSTAMP:20260504T005517Z
+UID:readings-20260719-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 16th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Wisdom 12:13\,16-19\nResponsorial Psalm:  Ps 86:5-6\,9-10\,15-16\nSecond R
+ eading:      Romans 8:26-27\nGospel:              Matthew 13:24-43\n\nRefl
+ ection:\n"Let both grow together until the harvest." — Matt 13:30
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 16th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 13:24-43\n"Let both grow together until the harvest." — Mat
+ t 13:30
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 17th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260726
+DTEND;VALUE=DATE:20260727
+DTSTAMP:20260504T005517Z
+UID:readings-20260726-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 17th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ 1 Kings 3:5\,7-12\nResponsorial Psalm:  Ps 119:57\,72\,76-77\,127-130\nSec
+ ond Reading:      Romans 8:28-30\nGospel:              Matthew 13:44-52\n\
+ nReflection:\n"The kingdom of heaven is like treasure hidden in a field." 
+ — Matt 13:44
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 17th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 13:44-52\n"The kingdom of heaven is like treasure hidden in a
+  field." — Matt 13:44
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 18th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260802
+DTEND;VALUE=DATE:20260803
+DTSTAMP:20260504T005517Z
+UID:readings-20260802-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 18th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Isaiah 55:1-3\nResponsorial Psalm:  Ps 145:8-9\,15-16\,17-18\nSecond Readi
+ ng:      Romans 8:35\,37-39\nGospel:              Matthew 14:13-21\n\nRefl
+ ection:\n"They all ate and were satisfied." — Matt 14:20
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 18th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 14:13-21\n"They all ate and were satisfied." — Matt 14:20
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 19th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260809
+DTEND;VALUE=DATE:20260810
+DTSTAMP:20260504T005517Z
+UID:readings-20260809-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 19th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ 1 Kings 19:9\,11-13\nResponsorial Psalm:  Ps 85:9\,10\,11-12\,13-14\nSecon
+ d Reading:      Romans 9:1-5\nGospel:              Matthew 14:22-33\n\nRef
+ lection:\n"Take heart\; it is I. Do not be afraid." — Matt 14:27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 19th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 14:22-33\n"Take heart\; it is I. Do not be afraid." — Matt 
+ 14:27
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 20th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260816
+DTEND;VALUE=DATE:20260817
+DTSTAMP:20260504T005517Z
+UID:readings-20260816-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 20th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Isaiah 56:1\,6-7\nResponsorial Psalm:  Ps 67:2-3\,5\,6\,8\nSecond Reading:
+       Romans 11:13-15\,29-32\nGospel:              Matthew 15:21-28\n\nRef
+ lection:\n"O woman\, great is your faith! Be it done for you as you desire
+ ." — Matt 15:28
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 20th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 15:21-28\n"O woman\, great is your faith! Be it done for you 
+ as you desire." — Matt 15:28
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 21th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260823
+DTEND;VALUE=DATE:20260824
+DTSTAMP:20260504T005517Z
+UID:readings-20260823-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 21th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Isaiah 22:19-23\nResponsorial Psalm:  Ps 138:1-2\,2-3\,6\,8\nSecond Readin
+ g:      Romans 11:33-36\nGospel:              Matthew 16:13-20\n\nReflecti
+ on:\n"You are Peter\, and on this rock I will build my church." — Matt 1
+ 6:18
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 21th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 16:13-20\n"You are Peter\, and on this rock I will build my c
+ hurch." — Matt 16:18
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 22th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+DTSTAMP:20260504T005517Z
+UID:readings-20260830-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 22th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Jeremiah 20:7-9\nResponsorial Psalm:  Ps 63:2\,3-4\,5-6\,8-9\nSecond Readi
+ ng:      Romans 12:1-2\nGospel:              Matthew 16:21-27\n\nReflectio
+ n:\n"Whoever would save his life will lose it\, but whoever loses his life
+  for my sake will find it." — Matt 16:25
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 22th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 16:21-27\n"Whoever would save his life will lose it\, but who
+ ever loses his life for my sake will find it." — Matt 16:25
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 23th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260906
+DTEND;VALUE=DATE:20260907
+DTSTAMP:20260504T005517Z
+UID:readings-20260906-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 23th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Ezekiel 33:7-9\nResponsorial Psalm:  Ps 95:1-2\,6-7\,8-9\nSecond Reading: 
+      Romans 13:8-10\nGospel:              Matthew 18:15-20\n\nReflection:\
+ n"Where two or three are gathered in my name\, there am I among them." —
+  Matt 18:20
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 23th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 18:15-20\n"Where two or three are gathered in my name\, there
+  am I among them." — Matt 18:20
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 24th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260913
+DTEND;VALUE=DATE:20260914
+DTSTAMP:20260504T005517Z
+UID:readings-20260913-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 24th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Sirach 27:30-28:7\nResponsorial Psalm:  Ps 103:1-2\,3-4\,9-10\,11-12\nSeco
+ nd Reading:      Romans 14:7-9\nGospel:              Matthew 18:21-35\n\nR
+ eflection:\n"I do not say to you seven times\, but seventy-seven times." 
+ — Matt 18:22
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 24th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 18:21-35\n"I do not say to you seven times\, but seventy-seve
+ n times." — Matt 18:22
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 25th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260920
+DTEND;VALUE=DATE:20260921
+DTSTAMP:20260504T005517Z
+UID:readings-20260920-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 25th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Isaiah 55:6-9\nResponsorial Psalm:  Ps 145:2-3\,8-9\,17-18\nSecond Reading
+ :      Philippians 1:20-24\,27\nGospel:              Matthew 20:1-16\n\nRe
+ flection:\n"Are you envious because I am generous?" — Matt 20:15
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 25th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 20:1-16\n"Are you envious because I am generous?" — Matt 20
+ :15
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 26th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+DTSTAMP:20260504T005517Z
+UID:readings-20260927-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 26th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Ezekiel 18:25-28\nResponsorial Psalm:  Ps 25:4-5\,6-7\,8-9\nSecond Reading
+ :      Philippians 2:1-11\nGospel:              Matthew 21:28-32\n\nReflec
+ tion:\n"Which of the two did the will of his father?" — Matt 21:31
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 26th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 21:28-32\n"Which of the two did the will of his father?" — 
+ Matt 21:31
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 27th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20261004
+DTEND;VALUE=DATE:20261005
+DTSTAMP:20260504T005517Z
+UID:readings-20261004-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 27th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Isaiah 5:1-7\nResponsorial Psalm:  Ps 80:9\,12\,13-14\,15-16\,19-20\nSecon
+ d Reading:      Philippians 4:6-9\nGospel:              Matthew 21:33-43\n
+ \nReflection:\n"The stone that the builders rejected has become the corner
+ stone." — Matt 21:42
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 27th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 21:33-43\n"The stone that the builders rejected has become th
+ e cornerstone." — Matt 21:42
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 28th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+DTSTAMP:20260504T005517Z
+UID:readings-20261011-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 28th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Isaiah 25:6-10\nResponsorial Psalm:  Ps 23:1-3\,3-4\,5\,6\nSecond Reading:
+       Philippians 4:12-14\,19-20\nGospel:              Matthew 22:1-14\n\n
+ Reflection:\n"Many are called\, but few are chosen." — Matt 22:14
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 28th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 22:1-14\n"Many are called\, but few are chosen." — Matt 22:
+ 14
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 29th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+DTSTAMP:20260504T005517Z
+UID:readings-20261018-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 29th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Isaiah 45:1\,4-6\nResponsorial Psalm:  Ps 96:1\,3\,4-5\,7-8\,9-10\nSecond 
+ Reading:      1 Thessalonians 1:1-5\nGospel:              Matthew 22:15-21
+ \n\nReflection:\n"Render to Caesar what is Caesar's\, and to God what is G
+ od's." — Matt 22:21
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 29th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 22:15-21\n"Render to Caesar what is Caesar's\, and to God wha
+ t is God's." — Matt 22:21
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 30th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+DTSTAMP:20260504T005517Z
+UID:readings-20261025-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 30th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Exodus 22:20-26\nResponsorial Psalm:  Ps 18:2-3\,3-4\,47\,51\nSecond Readi
+ ng:      1 Thessalonians 1:5-10\nGospel:              Matthew 22:34-40\n\n
+ Reflection:\n"You shall love the Lord your God with all your heart." — M
+ att 22:37
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 30th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 22:34-40\n"You shall love the Lord your God with all your hea
+ rt." — Matt 22:37
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 31th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+DTSTAMP:20260504T005517Z
+UID:readings-20261101-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 31th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Malachi 1:14-2:2\,8-10\nResponsorial Psalm:  Ps 131:1\,2\,3\nSecond Readin
+ g:      1 Thessalonians 2:7-9\,13\nGospel:              Matthew 23:1-12\n\
+ nReflection:\n"The greatest among you shall be your servant." — Matt 23:
+ 11
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 31th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 23:1-12\n"The greatest among you shall be your servant." — 
+ Matt 23:11
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 32th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+DTSTAMP:20260504T005517Z
+UID:readings-20261108-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 32th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Wisdom 6:12-16\nResponsorial Psalm:  Ps 63:2\,3-4\,5-6\,7-8\nSecond Readin
+ g:      1 Thessalonians 4:13-18\nGospel:              Matthew 25:1-13\n\nR
+ eflection:\n"Watch therefore\, for you know neither the day nor the hour."
+  — Matt 25:13
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 32th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 25:1-13\n"Watch therefore\, for you know neither the day nor 
+ the hour." — Matt 25:13
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 33th Sunday in Ordinary Time\, Year A
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+DTSTAMP:20260504T005517Z
+UID:readings-20261115-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 33th Sunday in Ordinary Time\nLe
+ ctionary Year: A (2026)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Proverbs 31:10-13\,19-20\,30-31\nResponsorial Psalm:  Ps 128:1-2\,3\,4-5\n
+ Second Reading:      1 Thessalonians 5:1-6\nGospel:              Matthew 2
+ 5:14-30\n\nReflection:\n"Well done\, good and faithful servant." — Matt 
+ 25:21
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 33th Sunday in Ordinary Time\, Year A\nGos
+ pel: Matthew 25:14-30\n"Well done\, good and faithful servant." — Matt 2
+ 5:21
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Christ the King\, Year A
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+DTSTAMP:20260504T005517Z
+UID:readings-20261122-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Christ the King\nLectionary Year
+ : A (2026)\nLiturgical Colour: White\n\nFirst Reading:       Ezekiel 34:11
+ -12\,15-17\nResponsorial Psalm:  Ps 23:1-2\,2-3\,5-6\nSecond Reading:     
+  1 Corinthians 15:20-26\,28\nGospel:              Matthew 25:31-46\n\nRefl
+ ection:\n"Whatever you did for one of the least of these brothers and sist
+ ers of mine\, you did for me." — Matt 25:40
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Christ the King\, Year A\nGospel: Matthew 
+ 25:31-46\n"Whatever you did for one of the least of these brothers and sis
+ ters of mine\, you did for me." — Matt 25:40
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 1st Sunday of Advent\, Year C
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+DTSTAMP:20260504T005517Z
+UID:readings-20261129-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 1st Sunday of Advent\nLectionary
+  Year: C (2026)\nLiturgical Colour: Violet\n\nFirst Reading:       Jeremia
+ h 33:14-16\nResponsorial Psalm:  Ps 25:4-5\,8-9\,10\,14\nSecond Reading:  
+     1 Thessalonians 3:12-4:2\nGospel:              Luke 21:25-28\,34-36\n\
+ nReflection:\n"Stand up and raise your heads\, because your redemption is 
+ drawing near." — Luke 21:28
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 1st Sunday of Advent\, Year C\nGospel: Luk
+ e 21:25-28\,34-36\n"Stand up and raise your heads\, because your redemptio
+ n is drawing near." — Luke 21:28
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 2nd Sunday of Advent\, Year C
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+DTSTAMP:20260504T005517Z
+UID:readings-20261206-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 2nd Sunday of Advent\nLectionary
+  Year: C (2026)\nLiturgical Colour: Violet\n\nFirst Reading:       Baruch 
+ 5:1-9\nResponsorial Psalm:  Ps 126:1-2\,2-3\,4-5\,6\nSecond Reading:      
+ Philippians 1:4-6\,8-11\nGospel:              Luke 3:1-6\n\nReflection:\n"
+ All flesh shall see the salvation of God." — Luke 3:6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 2nd Sunday of Advent\, Year C\nGospel: Luk
+ e 3:1-6\n"All flesh shall see the salvation of God." — Luke 3:6
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 3rd Sunday of Advent\, Year C
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+DTSTAMP:20260504T005517Z
+UID:readings-20261213-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 3rd Sunday of Advent\nLectionary
+  Year: C (2026)\nLiturgical Colour: Rose/Violet\n\nFirst Reading:       Ze
+ phaniah 3:14-18\nResponsorial Psalm:  Isaiah 12:2-3\,4\,5-6\nSecond Readin
+ g:      Philippians 4:4-7\nGospel:              Luke 3:10-18\n\nReflection
+ :\n"What then shall we do?" — Luke 3:10
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 3rd Sunday of Advent\, Year C\nGospel: Luk
+ e 3:10-18\n"What then shall we do?" — Luke 3:10
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 4th Sunday of Advent\, Year C
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+DTSTAMP:20260504T005517Z
+UID:readings-20261220-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 4th Sunday of Advent\nLectionary
+  Year: C (2026)\nLiturgical Colour: Violet\n\nFirst Reading:       Micah 5
+ :1-4\nResponsorial Psalm:  Ps 80:2-3\,15-16\,18-19\nSecond Reading:      H
+ ebrews 10:5-10\nGospel:              Luke 1:39-44\n\nReflection:\n"Blessed
+  are you among women\, and blessed is the fruit of your womb!" — Luke 1:
+ 42
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 4th Sunday of Advent\, Year C\nGospel: Luk
+ e 1:39-44\n"Blessed are you among women\, and blessed is the fruit of your
+  womb!" — Luke 1:42
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Epiphany of the Lord\, Year B
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20260504T005517Z
+UID:readings-20270103-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Epiphany of the Lord\nLectionary
+  Year: B (2027)\nLiturgical Colour: White\n\nFirst Reading:       Isaiah 6
+ 0:1-6\nResponsorial Psalm:  Ps 72:1-2\,7-8\,10-11\,12-13\nSecond Reading: 
+      Ephesians 3:2-3\,5-6\nGospel:              Matthew 2:1-12\n\nReflecti
+ on:\n"We saw his star when it rose and have come to worship him." — Matt
+  2:2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Epiphany of the Lord\, Year B\nGospel: Mat
+ thew 2:1-12\n"We saw his star when it rose and have come to worship him." 
+ — Matt 2:2
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Baptism of the Lord\, Year B
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20260504T005517Z
+UID:readings-20270110-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Baptism of the Lord\nLectionary 
+ Year: B (2027)\nLiturgical Colour: White\n\nFirst Reading:       Isaiah 42
+ :1-4\,6-7\nResponsorial Psalm:  Ps 29:1-2\,3-4\,3\,9-10\nSecond Reading:  
+     Acts 10:34-38\nGospel:              Mark 1:7-11\n\nReflection:\n"You a
+ re my beloved Son\; with you I am well pleased." — Mark 1:11
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Baptism of the Lord\, Year B\nGospel: Mark
+  1:7-11\n"You are my beloved Son\; with you I am well pleased." — Mark 1
+ :11
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 2nd Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+DTSTAMP:20260504T005517Z
+UID:readings-20270117-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 2nd Sunday in Ordinary Time\nLec
+ tionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       1
+  Samuel 3:3-10\,19\nResponsorial Psalm:  Ps 40:2\,4\,7-8\,8-9\,10\nSecond 
+ Reading:      1 Corinthians 6:13-15\,17-20\nGospel:              John 1:35
+ -42\n\nReflection:\n"We have found the Messiah." — John 1:41
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 2nd Sunday in Ordinary Time\, Year B\nGosp
+ el: John 1:35-42\n"We have found the Messiah." — John 1:41
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 3rd Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+DTSTAMP:20260504T005517Z
+UID:readings-20270124-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 3rd Sunday in Ordinary Time\nLec
+ tionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       J
+ onah 3:1-5\,10\nResponsorial Psalm:  Ps 25:4-5\,6-7\,8-9\nSecond Reading: 
+      1 Corinthians 7:29-31\nGospel:              Mark 1:14-20\n\nReflectio
+ n:\n"Follow me and I will make you become fishers of men." — Mark 1:17
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 3rd Sunday in Ordinary Time\, Year B\nGosp
+ el: Mark 1:14-20\n"Follow me and I will make you become fishers of men." 
+ — Mark 1:17
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 4th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DTSTAMP:20260504T005517Z
+UID:readings-20270131-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 4th Sunday in Ordinary Time\nLec
+ tionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       D
+ euteronomy 18:15-20\nResponsorial Psalm:  Ps 95:1-2\,6-7\,7-9\nSecond Read
+ ing:      1 Corinthians 7:32-35\nGospel:              Mark 1:21-28\n\nRefl
+ ection:\n"He taught them as one who had authority." — Mark 1:22
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 4th Sunday in Ordinary Time\, Year B\nGosp
+ el: Mark 1:21-28\n"He taught them as one who had authority." — Mark 1:22
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 5th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+DTSTAMP:20260504T005517Z
+UID:readings-20270207-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 5th Sunday in Ordinary Time\nLec
+ tionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       J
+ ob 7:1-4\,6-7\nResponsorial Psalm:  Ps 147:1-2\,3-4\,5-6\nSecond Reading: 
+      1 Corinthians 9:16-19\,22-23\nGospel:              Mark 1:29-39\n\nRe
+ flection:\n"He healed many who were sick with various diseases." — Mark 
+ 1:34
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 5th Sunday in Ordinary Time\, Year B\nGosp
+ el: Mark 1:29-39\n"He healed many who were sick with various diseases." 
+ — Mark 1:34
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 1st Sunday of Lent\, Year B
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+DTSTAMP:20260504T005517Z
+UID:readings-20270214-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 1st Sunday of Lent\nLectionary Y
+ ear: B (2027)\nLiturgical Colour: Violet\n\nFirst Reading:       Genesis 9
+ :8-15\nResponsorial Psalm:  Ps 25:4-5\,6-7\,8-9\nSecond Reading:      1 Pe
+ ter 3:18-22\nGospel:              Mark 1:12-15\n\nReflection:\n"The kingdo
+ m of God is at hand\; repent and believe in the gospel." — Mark 1:15
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 1st Sunday of Lent\, Year B\nGospel: Mark 
+ 1:12-15\n"The kingdom of God is at hand\; repent and believe in the gospel
+ ." — Mark 1:15
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 2nd Sunday of Lent\, Year B
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+DTSTAMP:20260504T005517Z
+UID:readings-20270221-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 2nd Sunday of Lent\nLectionary Y
+ ear: B (2027)\nLiturgical Colour: Violet\n\nFirst Reading:       Genesis 2
+ 2:1-2\,9-13\,15-18\nResponsorial Psalm:  Ps 116:10\,15\,16-17\,18-19\nSeco
+ nd Reading:      Romans 8:31-34\nGospel:              Mark 9:2-10\n\nRefle
+ ction:\n"This is my beloved Son\; listen to him." — Mark 9:7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 2nd Sunday of Lent\, Year B\nGospel: Mark 
+ 9:2-10\n"This is my beloved Son\; listen to him." — Mark 9:7
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 3rd Sunday of Lent\, Year B
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+DTSTAMP:20260504T005517Z
+UID:readings-20270228-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 3rd Sunday of Lent\nLectionary Y
+ ear: B (2027)\nLiturgical Colour: Violet\n\nFirst Reading:       Exodus 20
+ :1-17\nResponsorial Psalm:  Ps 19:8\,9\,10\,11\nSecond Reading:      1 Cor
+ inthians 1:22-25\nGospel:              John 2:13-25\n\nReflection:\n"Destr
+ oy this temple\, and in three days I will raise it up." — John 2:19
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 3rd Sunday of Lent\, Year B\nGospel: John 
+ 2:13-25\n"Destroy this temple\, and in three days I will raise it up." —
+  John 2:19
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 4th Sunday of Lent\, Year B
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+DTSTAMP:20260504T005517Z
+UID:readings-20270307-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 4th Sunday of Lent\nLectionary Y
+ ear: B (2027)\nLiturgical Colour: Rose/Violet\n\nFirst Reading:       2 Ch
+ ronicles 36:14-16\,19-23\nResponsorial Psalm:  Ps 137:1-2\,3\,4-5\,6\nSeco
+ nd Reading:      Ephesians 2:4-10\nGospel:              John 3:14-21\n\nRe
+ flection:\n"God so loved the world that he gave his only Son." — John 3:
+ 16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 4th Sunday of Lent\, Year B\nGospel: John 
+ 3:14-21\n"God so loved the world that he gave his only Son." — John 3:16
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 5th Sunday of Lent\, Year B
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+DTSTAMP:20260504T005517Z
+UID:readings-20270314-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 5th Sunday of Lent\nLectionary Y
+ ear: B (2027)\nLiturgical Colour: Violet\n\nFirst Reading:       Jeremiah 
+ 31:31-34\nResponsorial Psalm:  Ps 51:3-4\,12-13\,14-15\nSecond Reading:   
+    Hebrews 5:7-9\nGospel:              John 12:20-33\n\nReflection:\n"Unle
+ ss a grain of wheat falls into the earth and dies\, it remains alone." —
+  John 12:24
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 5th Sunday of Lent\, Year B\nGospel: John 
+ 12:20-33\n"Unless a grain of wheat falls into the earth and dies\, it rema
+ ins alone." — John 12:24
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Palm Sunday\, Year B
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+DTSTAMP:20260504T005517Z
+UID:readings-20270321-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Palm Sunday\nLectionary Year: B 
+ (2027)\nLiturgical Colour: Red\n\nFirst Reading:       Isaiah 50:4-7\nResp
+ onsorial Psalm:  Ps 22:8-9\,17-18\,19-20\,23-24\nSecond Reading:      Phil
+ ippians 2:6-11\nGospel:              Mark 14:1-15:47\n\nReflection:\n"He h
+ umbled himself by becoming obedient to the point of death." — Phil 2:8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Palm Sunday\, Year B\nGospel: Mark 14:1-15
+ :47\n"He humbled himself by becoming obedient to the point of death." — 
+ Phil 2:8
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Easter Sunday\, Year B
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+DTSTAMP:20260504T005517Z
+UID:readings-20270328-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Easter Sunday\nLectionary Year: 
+ B (2027)\nLiturgical Colour: White\n\nFirst Reading:       Acts 10:34\,37-
+ 43\nResponsorial Psalm:  Ps 118:1-2\,16-17\,22-23\nSecond Reading:      1 
+ Corinthians 5:6-8\nGospel:              John 20:1-9\n\nReflection:\n"He ha
+ s risen\, as he said." — Matt 28:6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Easter Sunday\, Year B\nGospel: John 20:1-
+ 9\n"He has risen\, as he said." — Matt 28:6
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 2nd Sunday of Easter (Divine Mercy)\, Year B
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+DTSTAMP:20260504T005517Z
+UID:readings-20270404-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 2nd Sunday of Easter (Divine Mer
+ cy)\nLectionary Year: B (2027)\nLiturgical Colour: White\n\nFirst Reading:
+        Acts 4:32-35\nResponsorial Psalm:  Ps 118:2-4\,13-15\,22-24\nSecond
+  Reading:      1 John 5:1-6\nGospel:              John 20:19-31\n\nReflect
+ ion:\n"Blessed are those who have not seen and yet have believed." — Joh
+ n 20:29
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 2nd Sunday of Easter (Divine Mercy)\, Year
+  B\nGospel: John 20:19-31\n"Blessed are those who have not seen and yet ha
+ ve believed." — John 20:29
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 3rd Sunday of Easter\, Year B
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+DTSTAMP:20260504T005517Z
+UID:readings-20270411-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 3rd Sunday of Easter\nLectionary
+  Year: B (2027)\nLiturgical Colour: White\n\nFirst Reading:       Acts 3:1
+ 3-15\,17-19\nResponsorial Psalm:  Ps 4:2\,4\,7-8\,9\nSecond Reading:      
+ 1 John 2:1-5\nGospel:              Luke 24:35-48\n\nReflection:\n"You are 
+ witnesses of these things." — Luke 24:48
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 3rd Sunday of Easter\, Year B\nGospel: Luk
+ e 24:35-48\n"You are witnesses of these things." — Luke 24:48
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 4th Sunday of Easter\, Year B
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+DTSTAMP:20260504T005517Z
+UID:readings-20270418-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 4th Sunday of Easter\nLectionary
+  Year: B (2027)\nLiturgical Colour: White\n\nFirst Reading:       Acts 4:8
+ -12\nResponsorial Psalm:  Ps 118:1\,8-9\,21-23\,26\,28\,29\nSecond Reading
+ :      1 John 3:1-2\nGospel:              John 10:11-18\n\nReflection:\n"I
+  am the good shepherd. The good shepherd lays down his life for the sheep.
+ " — John 10:11
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 4th Sunday of Easter\, Year B\nGospel: Joh
+ n 10:11-18\n"I am the good shepherd. The good shepherd lays down his life 
+ for the sheep." — John 10:11
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 5th Sunday of Easter\, Year B
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+DTSTAMP:20260504T005517Z
+UID:readings-20270425-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 5th Sunday of Easter\nLectionary
+  Year: B (2027)\nLiturgical Colour: White\n\nFirst Reading:       Acts 9:2
+ 6-31\nResponsorial Psalm:  Ps 22:26-27\,28\,30\,31-32\nSecond Reading:    
+   1 John 3:18-24\nGospel:              John 15:1-8\n\nReflection:\n"I am t
+ he vine\; you are the branches." — John 15:5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 5th Sunday of Easter\, Year B\nGospel: Joh
+ n 15:1-8\n"I am the vine\; you are the branches." — John 15:5
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 6th Sunday of Easter\, Year B
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+DTSTAMP:20260504T005517Z
+UID:readings-20270502-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 6th Sunday of Easter\nLectionary
+  Year: B (2027)\nLiturgical Colour: White\n\nFirst Reading:       Acts 10:
+ 25-26\,34-35\,44-48\nResponsorial Psalm:  Ps 98:1\,2-3\,3-4\nSecond Readin
+ g:      1 John 4:7-10\nGospel:              John 15:9-17\n\nReflection:\n"
+ Greater love has no one than this\, that someone lay down his life for his
+  friends." — John 15:13
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 6th Sunday of Easter\, Year B\nGospel: Joh
+ n 15:9-17\n"Greater love has no one than this\, that someone lay down his 
+ life for his friends." — John 15:13
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 7th Sunday of Easter\, Year B
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+DTSTAMP:20260504T005517Z
+UID:readings-20270509-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 7th Sunday of Easter\nLectionary
+  Year: B (2027)\nLiturgical Colour: White\n\nFirst Reading:       Acts 1:1
+ 5-17\,20-26\nResponsorial Psalm:  Ps 103:1-2\,11-12\,19-20\nSecond Reading
+ :      1 John 4:11-16\nGospel:              John 17:11-19\n\nReflection:\n
+ "Holy Father\, keep them in your name\, which you have given me." — John
+  17:11
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 7th Sunday of Easter\, Year B\nGospel: Joh
+ n 17:11-19\n"Holy Father\, keep them in your name\, which you have given m
+ e." — John 17:11
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Pentecost Sunday\, Year B
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+DTSTAMP:20260504T005517Z
+UID:readings-20270516-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Pentecost Sunday\nLectionary Yea
+ r: B (2027)\nLiturgical Colour: Red\n\nFirst Reading:       Acts 2:1-11\nR
+ esponsorial Psalm:  Ps 104:1\,24\,29-30\,31\,34\nSecond Reading:      Gala
+ tians 5:16-25\nGospel:              John 15:26-27\,16:12-15\n\nReflection:
+ \n"When the Spirit of truth comes\, he will guide you into all the truth."
+  — John 16:13
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Pentecost Sunday\, Year B\nGospel: John 15
+ :26-27\,16:12-15\n"When the Spirit of truth comes\, he will guide you into
+  all the truth." — John 16:13
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Trinity Sunday\, Year B
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+DTSTAMP:20260504T005517Z
+UID:readings-20270523-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Trinity Sunday\nLectionary Year:
+  B (2027)\nLiturgical Colour: White\n\nFirst Reading:       Deuteronomy 4:
+ 32-34\,39-40\nResponsorial Psalm:  Ps 33:4-5\,6\,9\,18-19\,20\,22\nSecond 
+ Reading:      Romans 8:14-17\nGospel:              Matthew 28:16-20\n\nRef
+ lection:\n"Go therefore and make disciples of all nations." — Matt 28:19
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Trinity Sunday\, Year B\nGospel: Matthew 2
+ 8:16-20\n"Go therefore and make disciples of all nations." — Matt 28:19
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Corpus Christi (Sunday transfer)\, Year B
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+DTSTAMP:20260504T005517Z
+UID:readings-20270530-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Corpus Christi (Sunday transfer)
+ \nLectionary Year: B (2027)\nLiturgical Colour: White\n\nFirst Reading:   
+     Exodus 24:3-8\nResponsorial Psalm:  Ps 116:12-13\,15-16\,17-18\nSecond
+  Reading:      Hebrews 9:11-15\nGospel:              Mark 14:12-16\,22-26\
+ n\nReflection:\n"This is my body...This is my blood of the covenant." — 
+ Mark 14:22\,24
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Corpus Christi (Sunday transfer)\, Year B\
+ nGospel: Mark 14:12-16\,22-26\n"This is my body...This is my blood of the 
+ covenant." — Mark 14:22\,24
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 10th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+DTSTAMP:20260504T005517Z
+UID:readings-20270606-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 10th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Genesis 3:9-15\nResponsorial Psalm:  Ps 130:1-2\,3-4\,5-6\,7-8\nSecond Rea
+ ding:      2 Corinthians 4:13-5:1\nGospel:              Mark 3:20-35\n\nRe
+ flection:\n"Whoever does the will of God\, he is my brother and sister and
+  mother." — Mark 3:35
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 10th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 3:20-35\n"Whoever does the will of God\, he is my brother and si
+ ster and mother." — Mark 3:35
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 11th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+DTSTAMP:20260504T005517Z
+UID:readings-20270613-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 11th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Ezekiel 17:22-24\nResponsorial Psalm:  Ps 92:2-3\,13-14\,15-16\nSecond Rea
+ ding:      2 Corinthians 5:6-10\nGospel:              Mark 4:26-34\n\nRefl
+ ection:\n"With what can we compare the kingdom of God?" — Mark 4:30
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 11th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 4:26-34\n"With what can we compare the kingdom of God?" — Mark
+  4:30
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 12th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+DTSTAMP:20260504T005517Z
+UID:readings-20270620-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 12th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Job 38:1\,8-11\nResponsorial Psalm:  Ps 107:23-24\,25-26\,28-29\,30-31\nSe
+ cond Reading:      2 Corinthians 5:14-17\nGospel:              Mark 4:35-4
+ 1\n\nReflection:\n"Why are you so afraid? Have you still no faith?" — Ma
+ rk 4:40
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 12th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 4:35-41\n"Why are you so afraid? Have you still no faith?" — M
+ ark 4:40
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 13th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+DTSTAMP:20260504T005517Z
+UID:readings-20270627-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 13th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Wisdom 1:13-15\,2:23-24\nResponsorial Psalm:  Ps 30:2\,4\,5-6\,11\,12\,13\
+ nSecond Reading:      2 Corinthians 8:7\,9\,13-15\nGospel:              Ma
+ rk 5:21-43\n\nReflection:\n"Do not fear\, only believe." — Mark 5:36
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 13th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 5:21-43\n"Do not fear\, only believe." — Mark 5:36
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 14th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+DTSTAMP:20260504T005517Z
+UID:readings-20270704-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 14th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Ezekiel 2:2-5\nResponsorial Psalm:  Ps 123:1-2\,2\,3-4\nSecond Reading:   
+    2 Corinthians 12:7-10\nGospel:              Mark 6:1-6\n\nReflection:\n
+ "A prophet is not without honour\, except in his hometown." — Mark 6:4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 14th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 6:1-6\n"A prophet is not without honour\, except in his hometown
+ ." — Mark 6:4
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 15th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+DTSTAMP:20260504T005517Z
+UID:readings-20270711-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 15th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Amos 7:12-15\nResponsorial Psalm:  Ps 85:9-10\,11-12\,13-14\nSecond Readin
+ g:      Ephesians 1:3-14\nGospel:              Mark 6:7-13\n\nReflection:\
+ n"He sent them out two by two." — Mark 6:7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 15th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 6:7-13\n"He sent them out two by two." — Mark 6:7
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 16th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+DTSTAMP:20260504T005517Z
+UID:readings-20270718-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 16th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Jeremiah 23:1-6\nResponsorial Psalm:  Ps 23:1-3\,3-4\,5\,6\nSecond Reading
+ :      Ephesians 2:13-18\nGospel:              Mark 6:30-34\n\nReflection:
+ \n"He had compassion on them\, because they were like sheep without a shep
+ herd." — Mark 6:34
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 16th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 6:30-34\n"He had compassion on them\, because they were like she
+ ep without a shepherd." — Mark 6:34
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 17th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+DTSTAMP:20260504T005517Z
+UID:readings-20270725-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 17th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ 2 Kings 4:42-44\nResponsorial Psalm:  Ps 145:10-11\,15-16\,17-18\nSecond R
+ eading:      Ephesians 4:1-6\nGospel:              John 6:1-15\n\nReflecti
+ on:\n"Gather up the leftover fragments\, that nothing may be lost." — Jo
+ hn 6:12
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 17th Sunday in Ordinary Time\, Year B\nGos
+ pel: John 6:1-15\n"Gather up the leftover fragments\, that nothing may be 
+ lost." — John 6:12
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 18th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+DTSTAMP:20260504T005517Z
+UID:readings-20270801-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 18th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Exodus 16:2-4\,12-15\nResponsorial Psalm:  Ps 78:3-4\,23-24\,25\,54\nSecon
+ d Reading:      Ephesians 4:17\,20-24\nGospel:              John 6:24-35\n
+ \nReflection:\n"I am the bread of life\; whoever comes to me shall not hun
+ ger." — John 6:35
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 18th Sunday in Ordinary Time\, Year B\nGos
+ pel: John 6:24-35\n"I am the bread of life\; whoever comes to me shall not
+  hunger." — John 6:35
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 19th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+DTSTAMP:20260504T005517Z
+UID:readings-20270808-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 19th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ 1 Kings 19:4-8\nResponsorial Psalm:  Ps 34:2-3\,4-5\,6-7\,8-9\nSecond Read
+ ing:      Ephesians 4:30-5:2\nGospel:              John 6:41-51\n\nReflect
+ ion:\n"I am the living bread that came down from heaven." — John 6:51
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 19th Sunday in Ordinary Time\, Year B\nGos
+ pel: John 6:41-51\n"I am the living bread that came down from heaven." —
+  John 6:51
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 20th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+DTSTAMP:20260504T005517Z
+UID:readings-20270815-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 20th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Proverbs 9:1-6\nResponsorial Psalm:  Ps 34:2-3\,4-5\,6-7\nSecond Reading: 
+      Ephesians 5:15-20\nGospel:              John 6:51-58\n\nReflection:\n
+ "Whoever feeds on my flesh and drinks my blood has eternal life." — John
+  6:54
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 20th Sunday in Ordinary Time\, Year B\nGos
+ pel: John 6:51-58\n"Whoever feeds on my flesh and drinks my blood has eter
+ nal life." — John 6:54
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 21th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+DTSTAMP:20260504T005517Z
+UID:readings-20270822-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 21th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Joshua 24:1-2\,15-17\,18\nResponsorial Psalm:  Ps 34:2-3\,16-17\,18-19\,20
+ -21\nSecond Reading:      Ephesians 5:21-32\nGospel:              John 6:6
+ 0-69\n\nReflection:\n"Lord\, to whom shall we go? You have the words of et
+ ernal life." — John 6:68
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 21th Sunday in Ordinary Time\, Year B\nGos
+ pel: John 6:60-69\n"Lord\, to whom shall we go? You have the words of eter
+ nal life." — John 6:68
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 22th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+DTSTAMP:20260504T005517Z
+UID:readings-20270829-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 22th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Deuteronomy 4:1-2\,6-8\nResponsorial Psalm:  Ps 15:2-3\,3-4\,4-5\nSecond R
+ eading:      James 1:17-18\,21-22\,27\nGospel:              Mark 7:1-8\,14
+ -15\,21-23\n\nReflection:\n"There is nothing outside a person that by goin
+ g into him can defile him." — Mark 7:15
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 22th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 7:1-8\,14-15\,21-23\n"There is nothing outside a person that by 
+ going into him can defile him." — Mark 7:15
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 23th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+DTSTAMP:20260504T005517Z
+UID:readings-20270905-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 23th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Isaiah 35:4-7\nResponsorial Psalm:  Ps 146:7\,8-9\,9-10\nSecond Reading:  
+     James 2:1-5\nGospel:              Mark 7:31-37\n\nReflection:\n"He has
+  done all things well." — Mark 7:37
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 23th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 7:31-37\n"He has done all things well." — Mark 7:37
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 24th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+DTSTAMP:20260504T005517Z
+UID:readings-20270912-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 24th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Isaiah 50:5-9\nResponsorial Psalm:  Ps 116:1-2\,3-4\,5-6\,8-9\nSecond Read
+ ing:      James 2:14-18\nGospel:              Mark 8:27-35\n\nReflection:\
+ n"You are the Christ." — Mark 8:29
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 24th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 8:27-35\n"You are the Christ." — Mark 8:29
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 25th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+DTSTAMP:20260504T005517Z
+UID:readings-20270919-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 25th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Wisdom 2:12\,17-20\nResponsorial Psalm:  Ps 54:3-4\,5\,6-8\nSecond Reading
+ :      James 3:16-4:3\nGospel:              Mark 9:30-37\n\nReflection:\n"
+ If anyone would be first\, he must be last of all and servant of all." —
+  Mark 9:35
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 25th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 9:30-37\n"If anyone would be first\, he must be last of all and 
+ servant of all." — Mark 9:35
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 26th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+DTSTAMP:20260504T005517Z
+UID:readings-20270926-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 26th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Numbers 11:25-29\nResponsorial Psalm:  Ps 19:8\,10\,12-13\,14\nSecond Read
+ ing:      James 5:1-6\nGospel:              Mark 9:38-43\,45\,47-48\n\nRef
+ lection:\n"Whoever is not against us is for us." — Mark 9:40
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 26th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 9:38-43\,45\,47-48\n"Whoever is not against us is for us." — M
+ ark 9:40
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 27th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+DTSTAMP:20260504T005517Z
+UID:readings-20271003-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 27th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Genesis 2:18-24\nResponsorial Psalm:  Ps 128:1-2\,3\,4-5\,6\nSecond Readin
+ g:      Hebrews 2:9-11\nGospel:              Mark 10:2-16\n\nReflection:\n
+ "What God has joined together\, let not man separate." — Mark 10:9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 27th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 10:2-16\n"What God has joined together\, let not man separate." 
+ — Mark 10:9
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 28th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+DTSTAMP:20260504T005517Z
+UID:readings-20271010-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 28th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Wisdom 7:7-11\nResponsorial Psalm:  Ps 90:12-13\,14-15\,16-17\nSecond Read
+ ing:      Hebrews 4:12-13\nGospel:              Mark 10:17-30\n\nReflectio
+ n:\n"With man it is impossible\, but not with God." — Mark 10:27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 28th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 10:17-30\n"With man it is impossible\, but not with God." — Ma
+ rk 10:27
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 29th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+DTSTAMP:20260504T005517Z
+UID:readings-20271017-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 29th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Isaiah 53:10-11\nResponsorial Psalm:  Ps 33:4-5\,18-19\,20\,22\nSecond Rea
+ ding:      Hebrews 4:14-16\nGospel:              Mark 10:35-45\n\nReflecti
+ on:\n"The Son of Man came not to be served but to serve." — Mark 10:45
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 29th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 10:35-45\n"The Son of Man came not to be served but to serve." 
+ — Mark 10:45
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 30th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+DTSTAMP:20260504T005517Z
+UID:readings-20271024-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 30th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Jeremiah 31:7-9\nResponsorial Psalm:  Ps 126:1-2\,2-3\,4-5\,6\nSecond Read
+ ing:      Hebrews 5:1-6\nGospel:              Mark 10:46-52\n\nReflection:
+ \n"Go your way\; your faith has made you well." — Mark 10:52
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 30th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 10:46-52\n"Go your way\; your faith has made you well." — Mark
+  10:52
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 31th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+DTSTAMP:20260504T005517Z
+UID:readings-20271031-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 31th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Deuteronomy 6:2-6\nResponsorial Psalm:  Ps 18:2-3\,3-4\,47\,51\nSecond Rea
+ ding:      Hebrews 7:23-28\nGospel:              Mark 12:28-34\n\nReflecti
+ on:\n"You shall love the Lord your God with all your heart." — Mark 12:3
+ 0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 31th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 12:28-34\n"You shall love the Lord your God with all your heart.
+ " — Mark 12:30
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 32th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+DTSTAMP:20260504T005517Z
+UID:readings-20271107-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 32th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ 1 Kings 17:10-16\nResponsorial Psalm:  Ps 146:7\,8-9\,9-10\nSecond Reading
+ :      Hebrews 9:24-28\nGospel:              Mark 12:38-44\n\nReflection:\
+ n"She out of her poverty has put in everything she had." — Mark 12:44
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 32th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 12:38-44\n"She out of her poverty has put in everything she had.
+ " — Mark 12:44
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 33th Sunday in Ordinary Time\, Year B
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+DTSTAMP:20260504T005517Z
+UID:readings-20271114-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 33th Sunday in Ordinary Time\nLe
+ ctionary Year: B (2027)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Daniel 12:1-3\nResponsorial Psalm:  Ps 16:5\,8\,9-10\,11\nSecond Reading: 
+      Hebrews 10:11-14\,18\nGospel:              Mark 13:24-32\n\nReflectio
+ n:\n"Heaven and earth will pass away\, but my words will not pass away." 
+ — Mark 13:31
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 33th Sunday in Ordinary Time\, Year B\nGos
+ pel: Mark 13:24-32\n"Heaven and earth will pass away\, but my words will n
+ ot pass away." — Mark 13:31
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Christ the King\, Year B
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+DTSTAMP:20260504T005517Z
+UID:readings-20271121-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Christ the King\nLectionary Year
+ : B (2027)\nLiturgical Colour: White\n\nFirst Reading:       Daniel 7:13-1
+ 4\nResponsorial Psalm:  Ps 93:1\,1-2\,5\nSecond Reading:      Revelation 1
+ :5-8\nGospel:              John 18:33-37\n\nReflection:\n"My kingdom is no
+ t of this world." — John 18:36
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Christ the King\, Year B\nGospel: John 18:
+ 33-37\n"My kingdom is not of this world." — John 18:36
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 1st Sunday of Advent\, Year A
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+DTSTAMP:20260504T005517Z
+UID:readings-20271128-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 1st Sunday of Advent\nLectionary
+  Year: A (2027)\nLiturgical Colour: Violet\n\nFirst Reading:       Isaiah 
+ 2:1-5\nResponsorial Psalm:  Ps 122:1-2\,3-4\,4-5\,6-7\,8-9\nSecond Reading
+ :      Romans 13:11-14\nGospel:              Matthew 24:37-44\n\nReflectio
+ n:\n"Stay awake\, for you do not know on what day your Lord is coming." 
+ — Matt 24:42
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 1st Sunday of Advent\, Year A\nGospel: Mat
+ thew 24:37-44\n"Stay awake\, for you do not know on what day your Lord is 
+ coming." — Matt 24:42
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 2nd Sunday of Advent\, Year A
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+DTSTAMP:20260504T005517Z
+UID:readings-20271205-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 2nd Sunday of Advent\nLectionary
+  Year: A (2027)\nLiturgical Colour: Violet\n\nFirst Reading:       Isaiah 
+ 11:1-10\nResponsorial Psalm:  Ps 72:1-2\,7-8\,12-13\,17\nSecond Reading:  
+     Romans 15:4-9\nGospel:              Matthew 3:1-12\n\nReflection:\n"Re
+ pent\, for the kingdom of heaven is at hand." — Matt 3:2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 2nd Sunday of Advent\, Year A\nGospel: Mat
+ thew 3:1-12\n"Repent\, for the kingdom of heaven is at hand." — Matt 3:2
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 3rd Sunday of Advent\, Year A
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+DTSTAMP:20260504T005517Z
+UID:readings-20271212-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 3rd Sunday of Advent\nLectionary
+  Year: A (2027)\nLiturgical Colour: Rose/Violet\n\nFirst Reading:       Is
+ aiah 35:1-6\,10\nResponsorial Psalm:  Ps 146:6-10\nSecond Reading:      Ja
+ mes 5:7-10\nGospel:              Matthew 11:2-11\n\nReflection:\n"Are you 
+ the one who is to come\, or shall we look for another?" — Matt 11:3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 3rd Sunday of Advent\, Year A\nGospel: Mat
+ thew 11:2-11\n"Are you the one who is to come\, or shall we look for anoth
+ er?" — Matt 11:3
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 4th Sunday of Advent\, Year A
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+DTSTAMP:20260504T005517Z
+UID:readings-20271219-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 4th Sunday of Advent\nLectionary
+  Year: A (2027)\nLiturgical Colour: Violet\n\nFirst Reading:       Isaiah 
+ 7:10-14\nResponsorial Psalm:  Ps 24:1-2\,3-4\,5-6\nSecond Reading:      Ro
+ mans 1:1-7\nGospel:              Matthew 1:18-24\n\nReflection:\n"The virg
+ in shall conceive and bear a son\, and they shall call his name Emmanuel."
+  — Matt 1:23
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 4th Sunday of Advent\, Year A\nGospel: Mat
+ thew 1:18-24\n"The virgin shall conceive and bear a son\, and they shall c
+ all his name Emmanuel." — Matt 1:23
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Epiphany of the Lord\, Year C
+DTSTART;VALUE=DATE:20280102
+DTEND;VALUE=DATE:20280103
+DTSTAMP:20260504T005517Z
+UID:readings-20280102-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Epiphany of the Lord\nLectionary
+  Year: C (2028)\nLiturgical Colour: White\n\nFirst Reading:       Isaiah 6
+ 0:1-6\nResponsorial Psalm:  Ps 72:1-2\,7-8\,10-11\,12-13\nSecond Reading: 
+      Ephesians 3:2-3\,5-6\nGospel:              Matthew 2:1-12\n\nReflecti
+ on:\n"We saw his star when it rose and have come to worship him." — Matt
+  2:2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Epiphany of the Lord\, Year C\nGospel: Mat
+ thew 2:1-12\n"We saw his star when it rose and have come to worship him." 
+ — Matt 2:2
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Baptism of the Lord\, Year C
+DTSTART;VALUE=DATE:20280109
+DTEND;VALUE=DATE:20280110
+DTSTAMP:20260504T005517Z
+UID:readings-20280109-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Baptism of the Lord\nLectionary 
+ Year: C (2028)\nLiturgical Colour: White\n\nFirst Reading:       Isaiah 40
+ :1-5\,9-11\nResponsorial Psalm:  Ps 104:1-2\,3-4\,24-25\,27-30\nSecond Rea
+ ding:      Titus 2:11-14\,3:4-7\nGospel:              Luke 3:15-16\,21-22\
+ n\nReflection:\n"You are my beloved Son\; with you I am well pleased." —
+  Luke 3:22
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Baptism of the Lord\, Year C\nGospel: Luke
+  3:15-16\,21-22\n"You are my beloved Son\; with you I am well pleased." 
+ — Luke 3:22
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 2nd Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280116
+DTEND;VALUE=DATE:20280117
+DTSTAMP:20260504T005517Z
+UID:readings-20280116-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 2nd Sunday in Ordinary Time\nLec
+ tionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       I
+ saiah 62:1-5\nResponsorial Psalm:  Ps 96:1-2\,2-3\,7-8\,9-10\nSecond Readi
+ ng:      1 Corinthians 12:4-11\nGospel:              John 2:1-11\n\nReflec
+ tion:\n"Do whatever he tells you." — John 2:5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 2nd Sunday in Ordinary Time\, Year C\nGosp
+ el: John 2:1-11\n"Do whatever he tells you." — John 2:5
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 3rd Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280123
+DTEND;VALUE=DATE:20280124
+DTSTAMP:20260504T005517Z
+UID:readings-20280123-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 3rd Sunday in Ordinary Time\nLec
+ tionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       N
+ ehemiah 8:2-4\,5-6\,8-10\nResponsorial Psalm:  Ps 19:8\,9\,10\,15\nSecond 
+ Reading:      1 Corinthians 12:12-30\nGospel:              Luke 1:1-4\,4:1
+ 4-21\n\nReflection:\n"Today this Scripture has been fulfilled in your hear
+ ing." — Luke 4:21
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 3rd Sunday in Ordinary Time\, Year C\nGosp
+ el: Luke 1:1-4\,4:14-21\n"Today this Scripture has been fulfilled in your 
+ hearing." — Luke 4:21
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 4th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280130
+DTEND;VALUE=DATE:20280131
+DTSTAMP:20260504T005517Z
+UID:readings-20280130-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 4th Sunday in Ordinary Time\nLec
+ tionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       J
+ eremiah 1:4-5\,17-19\nResponsorial Psalm:  Ps 71:1-2\,3-4\,5-6\,15\,17\nSe
+ cond Reading:      1 Corinthians 12:31-13:13\nGospel:              Luke 4:
+ 21-30\n\nReflection:\n"Love is patient and kind." — 1 Cor 13:4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 4th Sunday in Ordinary Time\, Year C\nGosp
+ el: Luke 4:21-30\n"Love is patient and kind." — 1 Cor 13:4
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 5th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280206
+DTEND;VALUE=DATE:20280207
+DTSTAMP:20260504T005517Z
+UID:readings-20280206-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 5th Sunday in Ordinary Time\nLec
+ tionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       I
+ saiah 6:1-2\,3-8\nResponsorial Psalm:  Ps 138:1-2\,2-3\,4-5\,7-8\nSecond R
+ eading:      1 Corinthians 15:1-11\nGospel:              Luke 5:1-11\n\nRe
+ flection:\n"Do not be afraid\; from now on you will be catching men." — 
+ Luke 5:10
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 5th Sunday in Ordinary Time\, Year C\nGosp
+ el: Luke 5:1-11\n"Do not be afraid\; from now on you will be catching men.
+ " — Luke 5:10
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 6th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280213
+DTEND;VALUE=DATE:20280214
+DTSTAMP:20260504T005517Z
+UID:readings-20280213-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 6th Sunday in Ordinary Time\nLec
+ tionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       J
+ eremiah 17:5-8\nResponsorial Psalm:  Ps 1:1-2\,3\,4\,6\nSecond Reading:   
+    1 Corinthians 15:12\,16-20\nGospel:              Luke 6:17\,20-26\n\nRe
+ flection:\n"Blessed are you who are poor\, for yours is the kingdom of God
+ ." — Luke 6:20
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 6th Sunday in Ordinary Time\, Year C\nGosp
+ el: Luke 6:17\,20-26\n"Blessed are you who are poor\, for yours is the kin
+ gdom of God." — Luke 6:20
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 7th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280220
+DTEND;VALUE=DATE:20280221
+DTSTAMP:20260504T005517Z
+UID:readings-20280220-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 7th Sunday in Ordinary Time\nLec
+ tionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       1
+  Samuel 26:2\,7-9\,12-13\,22-23\nResponsorial Psalm:  Ps 103:1-2\,3-4\,8\,
+ 10\,12-13\nSecond Reading:      1 Corinthians 15:45-49\nGospel:           
+    Luke 6:27-38\n\nReflection:\n"Be merciful\, even as your Father is merc
+ iful." — Luke 6:36
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 7th Sunday in Ordinary Time\, Year C\nGosp
+ el: Luke 6:27-38\n"Be merciful\, even as your Father is merciful." — Luk
+ e 6:36
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 8th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280227
+DTEND;VALUE=DATE:20280228
+DTSTAMP:20260504T005517Z
+UID:readings-20280227-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 8th Sunday in Ordinary Time\nLec
+ tionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       S
+ irach 27:4-7\nResponsorial Psalm:  Ps 92:2-3\,13-14\,15-16\nSecond Reading
+ :      1 Corinthians 15:54-58\nGospel:              Luke 6:39-45\n\nReflec
+ tion:\n"Out of the abundance of the heart his mouth speaks." — Luke 6:45
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 8th Sunday in Ordinary Time\, Year C\nGosp
+ el: Luke 6:39-45\n"Out of the abundance of the heart his mouth speaks." 
+ — Luke 6:45
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 1st Sunday of Lent\, Year C
+DTSTART;VALUE=DATE:20280305
+DTEND;VALUE=DATE:20280306
+DTSTAMP:20260504T005517Z
+UID:readings-20280305-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 1st Sunday of Lent\nLectionary Y
+ ear: C (2028)\nLiturgical Colour: Violet\n\nFirst Reading:       Deuterono
+ my 26:4-10\nResponsorial Psalm:  Ps 91:1-2\,10-11\,12-13\,14-15\nSecond Re
+ ading:      Romans 10:8-13\nGospel:              Luke 4:1-13\n\nReflection
+ :\n"Man shall not live by bread alone." — Luke 4:4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 1st Sunday of Lent\, Year C\nGospel: Luke 
+ 4:1-13\n"Man shall not live by bread alone." — Luke 4:4
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 2nd Sunday of Lent\, Year C
+DTSTART;VALUE=DATE:20280312
+DTEND;VALUE=DATE:20280313
+DTSTAMP:20260504T005517Z
+UID:readings-20280312-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 2nd Sunday of Lent\nLectionary Y
+ ear: C (2028)\nLiturgical Colour: Violet\n\nFirst Reading:       Genesis 1
+ 5:5-12\,17-18\nResponsorial Psalm:  Ps 27:1\,7-8\,8-9\,13-14\nSecond Readi
+ ng:      Philippians 3:17-4:1\nGospel:              Luke 9:28-36\n\nReflec
+ tion:\n"This is my Son\, my Chosen One\; listen to him!" — Luke 9:35
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 2nd Sunday of Lent\, Year C\nGospel: Luke 
+ 9:28-36\n"This is my Son\, my Chosen One\; listen to him!" — Luke 9:35
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 3rd Sunday of Lent\, Year C
+DTSTART;VALUE=DATE:20280319
+DTEND;VALUE=DATE:20280320
+DTSTAMP:20260504T005517Z
+UID:readings-20280319-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 3rd Sunday of Lent\nLectionary Y
+ ear: C (2028)\nLiturgical Colour: Violet\n\nFirst Reading:       Exodus 3:
+ 1-8\,13-15\nResponsorial Psalm:  Ps 103:1-2\,3-4\,6-7\,8\,11\nSecond Readi
+ ng:      1 Corinthians 10:1-6\,10-12\nGospel:              Luke 13:1-9\n\n
+ Reflection:\n"Unless you repent\, you will all likewise perish." — Luke 
+ 13:3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 3rd Sunday of Lent\, Year C\nGospel: Luke 
+ 13:1-9\n"Unless you repent\, you will all likewise perish." — Luke 13:3
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 4th Sunday of Lent\, Year C
+DTSTART;VALUE=DATE:20280326
+DTEND;VALUE=DATE:20280327
+DTSTAMP:20260504T005517Z
+UID:readings-20280326-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 4th Sunday of Lent\nLectionary Y
+ ear: C (2028)\nLiturgical Colour: Rose/Violet\n\nFirst Reading:       Josh
+ ua 5:9\,10-12\nResponsorial Psalm:  Ps 34:2-3\,4-5\,6-7\nSecond Reading:  
+     2 Corinthians 5:17-21\nGospel:              Luke 15:1-3\,11-32\n\nRefl
+ ection:\n"This my son was dead\, and is alive again\; he was lost\, and is
+  found." — Luke 15:24
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 4th Sunday of Lent\, Year C\nGospel: Luke 
+ 15:1-3\,11-32\n"This my son was dead\, and is alive again\; he was lost\, 
+ and is found." — Luke 15:24
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 5th Sunday of Lent\, Year C
+DTSTART;VALUE=DATE:20280402
+DTEND;VALUE=DATE:20280403
+DTSTAMP:20260504T005517Z
+UID:readings-20280402-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 5th Sunday of Lent\nLectionary Y
+ ear: C (2028)\nLiturgical Colour: Violet\n\nFirst Reading:       Isaiah 43
+ :16-21\nResponsorial Psalm:  Ps 126:1-2\,2-3\,4-5\,6\nSecond Reading:     
+  Philippians 3:8-14\nGospel:              John 8:1-11\n\nReflection:\n"Nei
+ ther do I condemn you\; go\, and from now on sin no more." — John 8:11
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 5th Sunday of Lent\, Year C\nGospel: John 
+ 8:1-11\n"Neither do I condemn you\; go\, and from now on sin no more." —
+  John 8:11
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Palm Sunday\, Year C
+DTSTART;VALUE=DATE:20280409
+DTEND;VALUE=DATE:20280410
+DTSTAMP:20260504T005517Z
+UID:readings-20280409-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Palm Sunday\nLectionary Year: C 
+ (2028)\nLiturgical Colour: Red\n\nFirst Reading:       Isaiah 50:4-7\nResp
+ onsorial Psalm:  Ps 22:8-9\,17-18\,19-20\,23-24\nSecond Reading:      Phil
+ ippians 2:6-11\nGospel:              Luke 22:14-23:56\n\nReflection:\n"He 
+ humbled himself by becoming obedient to the point of death." — Phil 2:8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Palm Sunday\, Year C\nGospel: Luke 22:14-2
+ 3:56\n"He humbled himself by becoming obedient to the point of death." —
+  Phil 2:8
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Easter Sunday\, Year C
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+DTSTAMP:20260504T005517Z
+UID:readings-20280416-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Easter Sunday\nLectionary Year: 
+ C (2028)\nLiturgical Colour: White\n\nFirst Reading:       Acts 10:34\,37-
+ 43\nResponsorial Psalm:  Ps 118:1-2\,16-17\,22-23\nSecond Reading:      1 
+ Corinthians 5:6-8\nGospel:              John 20:1-9\n\nReflection:\n"He ha
+ s risen\, as he said." — Matt 28:6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Easter Sunday\, Year C\nGospel: John 20:1-
+ 9\n"He has risen\, as he said." — Matt 28:6
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 2nd Sunday of Easter (Divine Mercy)\, Year C
+DTSTART;VALUE=DATE:20280423
+DTEND;VALUE=DATE:20280424
+DTSTAMP:20260504T005517Z
+UID:readings-20280423-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 2nd Sunday of Easter (Divine Mer
+ cy)\nLectionary Year: C (2028)\nLiturgical Colour: White\n\nFirst Reading:
+        Acts 5:12-16\nResponsorial Psalm:  Ps 118:2-4\,13-15\,22-24\nSecond
+  Reading:      Revelation 1:9-11\,12-13\,17-19\nGospel:              John 
+ 20:19-31\n\nReflection:\n"Blessed are those who have not seen and yet have
+  believed." — John 20:29
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 2nd Sunday of Easter (Divine Mercy)\, Year
+  C\nGospel: John 20:19-31\n"Blessed are those who have not seen and yet ha
+ ve believed." — John 20:29
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 3rd Sunday of Easter\, Year C
+DTSTART;VALUE=DATE:20280430
+DTEND;VALUE=DATE:20280501
+DTSTAMP:20260504T005517Z
+UID:readings-20280430-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 3rd Sunday of Easter\nLectionary
+  Year: C (2028)\nLiturgical Colour: White\n\nFirst Reading:       Acts 5:2
+ 7-32\,40-41\nResponsorial Psalm:  Ps 30:2\,4\,5-6\,11-12\,13\nSecond Readi
+ ng:      Revelation 5:11-14\nGospel:              John 21:1-19\n\nReflecti
+ on:\n"Do you love me?" — John 21:17
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 3rd Sunday of Easter\, Year C\nGospel: Joh
+ n 21:1-19\n"Do you love me?" — John 21:17
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 4th Sunday of Easter\, Year C
+DTSTART;VALUE=DATE:20280507
+DTEND;VALUE=DATE:20280508
+DTSTAMP:20260504T005517Z
+UID:readings-20280507-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 4th Sunday of Easter\nLectionary
+  Year: C (2028)\nLiturgical Colour: White\n\nFirst Reading:       Acts 13:
+ 14\,43-52\nResponsorial Psalm:  Ps 100:1-2\,3\,5\nSecond Reading:      Rev
+ elation 7:9\,14-17\nGospel:              John 10:27-30\n\nReflection:\n"My
+  sheep hear my voice\, and I know them\, and they follow me." — John 10:
+ 27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 4th Sunday of Easter\, Year C\nGospel: Joh
+ n 10:27-30\n"My sheep hear my voice\, and I know them\, and they follow me
+ ." — John 10:27
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 5th Sunday of Easter\, Year C
+DTSTART;VALUE=DATE:20280514
+DTEND;VALUE=DATE:20280515
+DTSTAMP:20260504T005517Z
+UID:readings-20280514-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 5th Sunday of Easter\nLectionary
+  Year: C (2028)\nLiturgical Colour: White\n\nFirst Reading:       Acts 14:
+ 21-27\nResponsorial Psalm:  Ps 145:8-9\,10-11\,12-13\nSecond Reading:     
+  Revelation 21:1-5\nGospel:              John 13:31-33\,34-35\n\nReflectio
+ n:\n"By this all people will know that you are my disciples\, if you have 
+ love for one another." — John 13:35
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 5th Sunday of Easter\, Year C\nGospel: Joh
+ n 13:31-33\,34-35\n"By this all people will know that you are my disciples
+ \, if you have love for one another." — John 13:35
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 6th Sunday of Easter\, Year C
+DTSTART;VALUE=DATE:20280521
+DTEND;VALUE=DATE:20280522
+DTSTAMP:20260504T005517Z
+UID:readings-20280521-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 6th Sunday of Easter\nLectionary
+  Year: C (2028)\nLiturgical Colour: White\n\nFirst Reading:       Acts 15:
+ 1-2\,22-29\nResponsorial Psalm:  Ps 67:2-3\,5\,6\,8\nSecond Reading:      
+ Revelation 21:10-14\,22-23\nGospel:              John 14:23-29\n\nReflecti
+ on:\n"Peace I leave with you\; my peace I give to you." — John 14:27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 6th Sunday of Easter\, Year C\nGospel: Joh
+ n 14:23-29\n"Peace I leave with you\; my peace I give to you." — John 14
+ :27
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 7th Sunday of Easter\, Year C
+DTSTART;VALUE=DATE:20280528
+DTEND;VALUE=DATE:20280529
+DTSTAMP:20260504T005517Z
+UID:readings-20280528-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 7th Sunday of Easter\nLectionary
+  Year: C (2028)\nLiturgical Colour: White\n\nFirst Reading:       Acts 7:5
+ 5-60\nResponsorial Psalm:  Ps 97:1-2\,6-7\,9\nSecond Reading:      Revelat
+ ion 22:12-14\,16-17\,20\nGospel:              John 17:20-26\n\nReflection:
+ \n"That they may all be one." — John 17:21
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 7th Sunday of Easter\, Year C\nGospel: Joh
+ n 17:20-26\n"That they may all be one." — John 17:21
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Pentecost Sunday\, Year C
+DTSTART;VALUE=DATE:20280604
+DTEND;VALUE=DATE:20280605
+DTSTAMP:20260504T005517Z
+UID:readings-20280604-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Pentecost Sunday\nLectionary Yea
+ r: C (2028)\nLiturgical Colour: Red\n\nFirst Reading:       Acts 2:1-11\nR
+ esponsorial Psalm:  Ps 104:1\,24\,29-30\,31\,34\nSecond Reading:      Roma
+ ns 8:8-17\nGospel:              John 14:15-16\,23-26\n\nReflection:\n"The 
+ Holy Spirit\, whom the Father will send in my name\, he will teach you all
+  things." — John 14:26
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Pentecost Sunday\, Year C\nGospel: John 14
+ :15-16\,23-26\n"The Holy Spirit\, whom the Father will send in my name\, h
+ e will teach you all things." — John 14:26
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Trinity Sunday\, Year C
+DTSTART;VALUE=DATE:20280611
+DTEND;VALUE=DATE:20280612
+DTSTAMP:20260504T005517Z
+UID:readings-20280611-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Trinity Sunday\nLectionary Year:
+  C (2028)\nLiturgical Colour: White\n\nFirst Reading:       Proverbs 8:22-
+ 31\nResponsorial Psalm:  Ps 8:4-5\,6-7\,8-9\nSecond Reading:      Romans 5
+ :1-5\nGospel:              John 16:12-15\n\nReflection:\n"When the Spirit 
+ of truth comes\, he will guide you into all the truth." — John 16:13
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Trinity Sunday\, Year C\nGospel: John 16:1
+ 2-15\n"When the Spirit of truth comes\, he will guide you into all the tru
+ th." — John 16:13
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Corpus Christi (Sunday transfer)\, Year C
+DTSTART;VALUE=DATE:20280618
+DTEND;VALUE=DATE:20280619
+DTSTAMP:20260504T005517Z
+UID:readings-20280618-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Corpus Christi (Sunday transfer)
+ \nLectionary Year: C (2028)\nLiturgical Colour: White\n\nFirst Reading:   
+     Genesis 14:18-20\nResponsorial Psalm:  Ps 110:1\,2\,3\,4\nSecond Readi
+ ng:      1 Corinthians 11:23-26\nGospel:              Luke 9:11-17\n\nRefl
+ ection:\n"This is my body\, which is given for you. Do this in remembrance
+  of me." — Luke 22:19
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Corpus Christi (Sunday transfer)\, Year C\
+ nGospel: Luke 9:11-17\n"This is my body\, which is given for you. Do this 
+ in remembrance of me." — Luke 22:19
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 12th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280625
+DTEND;VALUE=DATE:20280626
+DTSTAMP:20260504T005517Z
+UID:readings-20280625-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 12th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Zechariah 12:10-11\nResponsorial Psalm:  Ps 63:2\,3-4\,5-6\,8-9\nSecond Re
+ ading:      Galatians 3:26-29\nGospel:              Luke 9:18-24\n\nReflec
+ tion:\n"If anyone would come after me\, let him deny himself and take up h
+ is cross." — Luke 9:23
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 12th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 9:18-24\n"If anyone would come after me\, let him deny himself a
+ nd take up his cross." — Luke 9:23
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 13th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280702
+DTEND;VALUE=DATE:20280703
+DTSTAMP:20260504T005517Z
+UID:readings-20280702-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 13th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ 1 Kings 19:16\,19-21\nResponsorial Psalm:  Ps 16:1-2\,5\,7-8\,9-10\,11\nSe
+ cond Reading:      Galatians 5:1\,13-18\nGospel:              Luke 9:51-62
+ \n\nReflection:\n"No one who puts his hand to the plough and looks back is
+  fit for the kingdom of God." — Luke 9:62
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 13th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 9:51-62\n"No one who puts his hand to the plough and looks back 
+ is fit for the kingdom of God." — Luke 9:62
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 14th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280709
+DTEND;VALUE=DATE:20280710
+DTSTAMP:20260504T005517Z
+UID:readings-20280709-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 14th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Isaiah 66:10-14\nResponsorial Psalm:  Ps 66:1-3\,4-5\,6-7\,16\,20\nSecond 
+ Reading:      Galatians 6:14-18\nGospel:              Luke 10:1-12\,17-20\
+ n\nReflection:\n"The harvest is plentiful\, but the labourers are few." 
+ — Luke 10:2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 14th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 10:1-12\,17-20\n"The harvest is plentiful\, but the labourers ar
+ e few." — Luke 10:2
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 15th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280716
+DTEND;VALUE=DATE:20280717
+DTSTAMP:20260504T005517Z
+UID:readings-20280716-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 15th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Deuteronomy 30:10-14\nResponsorial Psalm:  Ps 69:14\,17\,30-31\,33-34\,36-
+ 37\nSecond Reading:      Colossians 1:15-20\nGospel:              Luke 10:
+ 25-37\n\nReflection:\n"Go and do likewise." — Luke 10:37
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 15th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 10:25-37\n"Go and do likewise." — Luke 10:37
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 16th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280723
+DTEND;VALUE=DATE:20280724
+DTSTAMP:20260504T005517Z
+UID:readings-20280723-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 16th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Genesis 18:1-10\nResponsorial Psalm:  Ps 15:2-3\,3-4\,5\nSecond Reading:  
+     Colossians 1:24-28\nGospel:              Luke 10:38-42\n\nReflection:\
+ n"Mary has chosen the good portion\, which will not be taken away from her
+ ." — Luke 10:42
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 16th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 10:38-42\n"Mary has chosen the good portion\, which will not be 
+ taken away from her." — Luke 10:42
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 17th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280730
+DTEND;VALUE=DATE:20280731
+DTSTAMP:20260504T005517Z
+UID:readings-20280730-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 17th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Genesis 18:20-32\nResponsorial Psalm:  Ps 138:1-2\,2-3\,6-7\,7-8\nSecond R
+ eading:      Colossians 2:12-14\nGospel:              Luke 11:1-13\n\nRefl
+ ection:\n"Ask\, and it will be given to you\; seek\, and you will find." 
+ — Luke 11:9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 17th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 11:1-13\n"Ask\, and it will be given to you\; seek\, and you wil
+ l find." — Luke 11:9
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 18th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280806
+DTEND;VALUE=DATE:20280807
+DTSTAMP:20260504T005517Z
+UID:readings-20280806-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 18th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Ecclesiastes 1:2\,2:21-23\nResponsorial Psalm:  Ps 90:3-4\,5-6\,12-13\,14\
+ ,17\nSecond Reading:      Colossians 3:1-5\,9-11\nGospel:              Luk
+ e 12:13-21\n\nReflection:\n"One's life does not consist in the abundance o
+ f his possessions." — Luke 12:15
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 18th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 12:13-21\n"One's life does not consist in the abundance of his p
+ ossessions." — Luke 12:15
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 19th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280813
+DTEND;VALUE=DATE:20280814
+DTSTAMP:20260504T005517Z
+UID:readings-20280813-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 19th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Wisdom 18:6-9\nResponsorial Psalm:  Ps 33:1\,12\,18-19\,20-22\nSecond Read
+ ing:      Hebrews 11:1-2\,8-19\nGospel:              Luke 12:32-48\n\nRefl
+ ection:\n"Where your treasure is\, there will your heart be also." — Luk
+ e 12:34
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 19th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 12:32-48\n"Where your treasure is\, there will your heart be als
+ o." — Luke 12:34
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 20th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280820
+DTEND;VALUE=DATE:20280821
+DTSTAMP:20260504T005517Z
+UID:readings-20280820-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 20th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Jeremiah 38:4-6\,8-10\nResponsorial Psalm:  Ps 40:2\,3\,4\,18\nSecond Read
+ ing:      Hebrews 12:1-4\nGospel:              Luke 12:49-53\n\nReflection
+ :\n"I came to cast fire on the earth." — Luke 12:49
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 20th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 12:49-53\n"I came to cast fire on the earth." — Luke 12:49
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 21th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280827
+DTEND;VALUE=DATE:20280828
+DTSTAMP:20260504T005517Z
+UID:readings-20280827-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 21th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Isaiah 66:18-21\nResponsorial Psalm:  Ps 117:1\,2\nSecond Reading:      He
+ brews 12:5-7\,11-13\nGospel:              Luke 13:22-30\n\nReflection:\n"P
+ eople will come from east and west\, and from north and south\, and reclin
+ e at table in the kingdom of God." — Luke 13:29
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 21th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 13:22-30\n"People will come from east and west\, and from north 
+ and south\, and recline at table in the kingdom of God." — Luke 13:29
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 22th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280903
+DTEND;VALUE=DATE:20280904
+DTSTAMP:20260504T005517Z
+UID:readings-20280903-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 22th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Sirach 3:17-18\,20\,28-29\nResponsorial Psalm:  Ps 68:4-5\,6-7\,10-11\nSec
+ ond Reading:      Hebrews 12:18-19\,22-24\nGospel:              Luke 14:1\
+ ,7-14\n\nReflection:\n"Everyone who exalts himself will be humbled\, and h
+ e who humbles himself will be exalted." — Luke 14:11
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 22th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 14:1\,7-14\n"Everyone who exalts himself will be humbled\, and h
+ e who humbles himself will be exalted." — Luke 14:11
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 23th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280910
+DTEND;VALUE=DATE:20280911
+DTSTAMP:20260504T005517Z
+UID:readings-20280910-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 23th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Wisdom 9:13-18\nResponsorial Psalm:  Ps 90:3-4\,5-6\,12-13\,14\,17\nSecond
+  Reading:      Philemon 9-10\,12-17\nGospel:              Luke 14:25-33\n\
+ nReflection:\n"Whoever does not bear his own cross and come after me canno
+ t be my disciple." — Luke 14:27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 23th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 14:25-33\n"Whoever does not bear his own cross and come after me
+  cannot be my disciple." — Luke 14:27
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 24th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280917
+DTEND;VALUE=DATE:20280918
+DTSTAMP:20260504T005517Z
+UID:readings-20280917-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 24th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Exodus 32:7-11\,13-14\nResponsorial Psalm:  Ps 51:3-4\,12-13\,17\,19\nSeco
+ nd Reading:      1 Timothy 1:12-17\nGospel:              Luke 15:1-32\n\nR
+ eflection:\n"There will be more joy in heaven over one sinner who repents.
+ " — Luke 15:7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 24th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 15:1-32\n"There will be more joy in heaven over one sinner who r
+ epents." — Luke 15:7
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 25th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20280924
+DTEND;VALUE=DATE:20280925
+DTSTAMP:20260504T005517Z
+UID:readings-20280924-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 25th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Amos 8:4-7\nResponsorial Psalm:  Ps 113:1-2\,4-6\,7-8\nSecond Reading:    
+   1 Timothy 2:1-8\nGospel:              Luke 16:1-13\n\nReflection:\n"You 
+ cannot serve God and money." — Luke 16:13
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 25th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 16:1-13\n"You cannot serve God and money." — Luke 16:13
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 26th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20281001
+DTEND;VALUE=DATE:20281002
+DTSTAMP:20260504T005517Z
+UID:readings-20281001-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 26th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Amos 6:1\,4-7\nResponsorial Psalm:  Ps 146:7\,8-9\,9-10\nSecond Reading:  
+     1 Timothy 6:11-16\nGospel:              Luke 16:19-31\n\nReflection:\n
+ "Between us and you a great chasm has been fixed." — Luke 16:26
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 26th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 16:19-31\n"Between us and you a great chasm has been fixed." —
+  Luke 16:26
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 27th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20281008
+DTEND;VALUE=DATE:20281009
+DTSTAMP:20260504T005517Z
+UID:readings-20281008-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 27th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Habakkuk 1:2-3\,2:2-4\nResponsorial Psalm:  Ps 95:1-2\,6-7\,8-9\nSecond Re
+ ading:      2 Timothy 1:6-8\,13-14\nGospel:              Luke 17:5-10\n\nR
+ eflection:\n"If you had faith like a grain of mustard seed\, you could say
+  to this mulberry tree\, Be uprooted." — Luke 17:6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 27th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 17:5-10\n"If you had faith like a grain of mustard seed\, you co
+ uld say to this mulberry tree\, Be uprooted." — Luke 17:6
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 28th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20281015
+DTEND;VALUE=DATE:20281016
+DTSTAMP:20260504T005517Z
+UID:readings-20281015-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 28th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ 2 Kings 5:14-17\nResponsorial Psalm:  Ps 98:1\,2-3\,3-4\nSecond Reading:  
+     2 Timothy 2:8-13\nGospel:              Luke 17:11-19\n\nReflection:\n"
+ Was no one found to return and give praise to God except this foreigner?" 
+ — Luke 17:18
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 28th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 17:11-19\n"Was no one found to return and give praise to God exc
+ ept this foreigner?" — Luke 17:18
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 29th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20281022
+DTEND;VALUE=DATE:20281023
+DTSTAMP:20260504T005517Z
+UID:readings-20281022-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 29th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Exodus 17:8-13\nResponsorial Psalm:  Ps 121:1-2\,3-4\,5-6\,7-8\nSecond Rea
+ ding:      2 Timothy 3:14-4:2\nGospel:              Luke 18:1-8\n\nReflect
+ ion:\n"And will not God give justice to his elect\, who cry to him day and
+  night?" — Luke 18:7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 29th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 18:1-8\n"And will not God give justice to his elect\, who cry to
+  him day and night?" — Luke 18:7
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 30th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20281029
+DTEND;VALUE=DATE:20281030
+DTSTAMP:20260504T005517Z
+UID:readings-20281029-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 30th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Sirach 35:12-14\,16-18\nResponsorial Psalm:  Ps 34:2-3\,17-18\,19\,23\nSec
+ ond Reading:      2 Timothy 4:6-8\,16-18\nGospel:              Luke 18:9-1
+ 4\n\nReflection:\n"God\, be merciful to me\, a sinner!" — Luke 18:13
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 30th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 18:9-14\n"God\, be merciful to me\, a sinner!" — Luke 18:13
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 31th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20281105
+DTEND;VALUE=DATE:20281106
+DTSTAMP:20260504T005517Z
+UID:readings-20281105-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 31th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Wisdom 11:22-12:2\nResponsorial Psalm:  Ps 145:1-2\,8-9\,10-11\,13-14\nSec
+ ond Reading:      2 Thessalonians 1:11-2:2\nGospel:              Luke 19:1
+ -10\n\nReflection:\n"The Son of Man came to seek and to save the lost." 
+ — Luke 19:10
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 31th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 19:1-10\n"The Son of Man came to seek and to save the lost." —
+  Luke 19:10
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 32th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20281112
+DTEND;VALUE=DATE:20281113
+DTSTAMP:20260504T005517Z
+UID:readings-20281112-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 32th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ 2 Maccabees 7:1-2\,9-14\nResponsorial Psalm:  Ps 17:1\,5-6\,8\,15\nSecond 
+ Reading:      2 Thessalonians 2:16-3:5\nGospel:              Luke 20:27-38
+ \n\nReflection:\n"He is not God of the dead\, but of the living." — Luke
+  20:38
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 32th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 20:27-38\n"He is not God of the dead\, but of the living." — L
+ uke 20:38
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 33th Sunday in Ordinary Time\, Year C
+DTSTART;VALUE=DATE:20281119
+DTEND;VALUE=DATE:20281120
+DTSTAMP:20260504T005517Z
+UID:readings-20281119-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 33th Sunday in Ordinary Time\nLe
+ ctionary Year: C (2028)\nLiturgical Colour: Green\n\nFirst Reading:       
+ Malachi 3:19-20\nResponsorial Psalm:  Ps 98:5-6\,7-8\,9\nSecond Reading:  
+     2 Thessalonians 3:7-12\nGospel:              Luke 21:5-19\n\nReflectio
+ n:\n"By your endurance you will gain your lives." — Luke 21:19
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 33th Sunday in Ordinary Time\, Year C\nGos
+ pel: Luke 21:5-19\n"By your endurance you will gain your lives." — Luke 
+ 21:19
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — Christ the King\, Year C
+DTSTART;VALUE=DATE:20281126
+DTEND;VALUE=DATE:20281127
+DTSTAMP:20260504T005517Z
+UID:readings-20281126-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — Christ the King\nLectionary Year
+ : C (2028)\nLiturgical Colour: White\n\nFirst Reading:       2 Samuel 5:1-
+ 3\nResponsorial Psalm:  Ps 122:1-2\,3-4\,4-5\nSecond Reading:      Colossi
+ ans 1:12-20\nGospel:              Luke 23:35-43\n\nReflection:\n"Today you
+  will be with me in paradise." — Luke 23:43
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — Christ the King\, Year C\nGospel: Luke 23:
+ 35-43\n"Today you will be with me in paradise." — Luke 23:43
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 1st Sunday of Advent\, Year B
+DTSTART;VALUE=DATE:20281203
+DTEND;VALUE=DATE:20281204
+DTSTAMP:20260504T005517Z
+UID:readings-20281203-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 1st Sunday of Advent\nLectionary
+  Year: B (2028)\nLiturgical Colour: Violet\n\nFirst Reading:       Isaiah 
+ 63:16-17\,64:1\,3-8\nResponsorial Psalm:  Ps 80:2-3\,15-16\,18-19\nSecond 
+ Reading:      1 Corinthians 1:3-9\nGospel:              Mark 13:33-37\n\nR
+ eflection:\n"Be on guard\, keep awake. For you do not know when the time w
+ ill come." — Mark 13:33
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 1st Sunday of Advent\, Year B\nGospel: Mar
+ k 13:33-37\n"Be on guard\, keep awake. For you do not know when the time w
+ ill come." — Mark 13:33
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 2nd Sunday of Advent\, Year B
+DTSTART;VALUE=DATE:20281210
+DTEND;VALUE=DATE:20281211
+DTSTAMP:20260504T005517Z
+UID:readings-20281210-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 2nd Sunday of Advent\nLectionary
+  Year: B (2028)\nLiturgical Colour: Violet\n\nFirst Reading:       Isaiah 
+ 40:1-5\,9-11\nResponsorial Psalm:  Ps 85:9-10\,11-12\,13-14\nSecond Readin
+ g:      2 Peter 3:8-14\nGospel:              Mark 1:1-8\n\nReflection:\n"P
+ repare the way of the Lord\, make his paths straight." — Mark 1:3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 2nd Sunday of Advent\, Year B\nGospel: Mar
+ k 1:1-8\n"Prepare the way of the Lord\, make his paths straight." — Mark
+  1:3
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 3rd Sunday of Advent\, Year B
+DTSTART;VALUE=DATE:20281217
+DTEND;VALUE=DATE:20281218
+DTSTAMP:20260504T005517Z
+UID:readings-20281217-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 3rd Sunday of Advent\nLectionary
+  Year: B (2028)\nLiturgical Colour: Rose/Violet\n\nFirst Reading:       Is
+ aiah 61:1-2\,10-11\nResponsorial Psalm:  Luke 1:46-50\,53-54\nSecond Readi
+ ng:      1 Thessalonians 5:16-24\nGospel:              John 1:6-8\,19-28\n
+ \nReflection:\n"Among you stands one you do not know." — John 1:26
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 3rd Sunday of Advent\, Year B\nGospel: Joh
+ n 1:6-8\,19-28\n"Among you stands one you do not know." — John 1:26
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sunday Readings — 4th Sunday of Advent\, Year B
+DTSTART;VALUE=DATE:20281224
+DTEND;VALUE=DATE:20281225
+DTSTAMP:20260504T005517Z
+UID:readings-20281224-ysm-francis@phcdiocese
+CATEGORIES:Sunday Readings\,Liturgical
+DESCRIPTION:Liturgical Season Reading — 4th Sunday of Advent\nLectionary
+  Year: B (2028)\nLiturgical Colour: Violet\n\nFirst Reading:       2 Samue
+ l 7:1-5\,8-12\,14\,16\nResponsorial Psalm:  Ps 89:2-3\,4-5\,27\,29\nSecond
+  Reading:      Romans 16:25-27\nGospel:              Luke 1:26-38\n\nRefle
+ ction:\n"Nothing will be impossible with God." — Luke 1:37
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sunday Readings — 4th Sunday of Advent\, Year B\nGospel: Luk
+ e 1:26-38\n"Nothing will be impossible with God." — Luke 1:37
+TRIGGER:-PT2H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
